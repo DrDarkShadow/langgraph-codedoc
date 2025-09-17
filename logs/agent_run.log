@@ -1,0 +1,224 @@
+2025-09-16 14:39:36,725 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): mermaid.ink:443
+2025-09-16 14:39:38,215 - urllib3.connectionpool - DEBUG - https://mermaid.ink:443 "GET /img/JSV7aW5pdDogeydmbG93Y2hhcnQnOiB7J2N1cnZlJzogJ2xpbmVhcid9fX0lJQpncmFwaCBURDsKCV9fc3RhcnRfXyhbPHA+X19zdGFydF9fPC9wPl0pOjo6Zmlyc3QKCWluaXRpYWxfY2xvbmVyKGluaXRpYWxfY2xvbmVyKQoJZ2l0X21vbml0b3IoZ2l0X21vbml0b3IpCglkaWZmX3BhcnNlcihkaWZmX3BhcnNlcikKCXNuaXBwZXRfZ2VuZXJhdG9yKHNuaXBwZXRfZ2VuZXJhdG9yKQoJZG9jX2dlbmVyYXRvcihkb2NfZ2VuZXJhdG9yKQoJZG9jX3VwZGF0ZXIoZG9jX3VwZGF0ZXIpCglfX2VuZF9fKFs8cD5fX2VuZF9fPC9wPl0pOjo6bGFzdAoJX19zdGFydF9fIC0tPiBpbml0aWFsX2Nsb25lcjsKCWRpZmZfcGFyc2VyIC0tPiBzbmlwcGV0X2dlbmVyYXRvcjsKCWRvY19nZW5lcmF0b3IgLS0+IGRvY191cGRhdGVyOwoJZ2l0X21vbml0b3IgLS0+IGRpZmZfcGFyc2VyOwoJaW5pdGlhbF9jbG9uZXIgLS4tPiBkb2NfZ2VuZXJhdG9yOwoJaW5pdGlhbF9jbG9uZXIgLS4tPiBnaXRfbW9uaXRvcjsKCXNuaXBwZXRfZ2VuZXJhdG9yIC0tPiBkb2NfdXBkYXRlcjsKCWRvY191cGRhdGVyIC0tPiBfX2VuZF9fOwoJY2xhc3NEZWYgZGVmYXVsdCBmaWxsOiNmMmYwZmYsbGluZS1oZWlnaHQ6MS4yCgljbGFzc0RlZiBmaXJzdCBmaWxsLW9wYWNpdHk6MAoJY2xhc3NEZWYgbGFzdCBmaWxsOiNiZmI2ZmMK?bgColor=!white HTTP/11" 200 21613
+2025-09-16 14:39:38,423 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.smith.langchain.com:443
+2025-09-16 14:39:38,544 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_22152\source_repo...
+2025-09-16 14:39:39,030 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "GET /info HTTP/11" 200 773
+2025-09-16 14:39:39,425 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:39:40,812 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-16 14:39:40,813 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_22152\docs_repo...
+2025-09-16 14:39:43,290 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-16 14:39:43,292 - root - INFO -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-16 14:39:45,100 - root - WARNING - No documentation snippets/content to update. Skipping.
+2025-09-16 14:39:45,102 - root - INFO -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-16 14:39:45,516 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:39:45,517 - langsmith.client - DEBUG - Closing Client.session
+2025-09-16 14:39:45,517 - langsmith.client - DEBUG - Closing Client.session
+2025-09-16 14:45:51,841 - root - INFO - --- 🚀 Starting Initial Run ---
+2025-09-16 14:45:51,842 - root - INFO - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-16 14:45:51,859 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.smith.langchain.com:443
+2025-09-16 14:45:51,970 - root - INFO - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-16 14:45:51,971 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_14416\source_repo...
+2025-09-16 14:45:52,172 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "GET /info HTTP/11" 200 773
+2025-09-16 14:45:52,561 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:45:54,154 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-16 14:45:54,154 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_14416\docs_repo...
+2025-09-16 14:45:57,149 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-16 14:45:57,155 - root - INFO -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-16 14:45:57,951 - root - INFO - --- 🧭 Making a decision based on repository state ---
+2025-09-16 14:45:57,958 - root - INFO -   [DECISION] -> Path: Initial Documentation
+2025-09-16 14:45:57,973 - root - INFO - --- 🧠 Starting Documentation Generator Node (File-by-File) ---
+2025-09-16 14:45:57,983 - root - INFO - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-16 14:45:57,994 - root - WARNING - No documentation snippets/content to update. Skipping.
+2025-09-16 14:45:58,010 - root - INFO -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-16 14:45:58,399 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:45:58,401 - langsmith.client - DEBUG - Closing Client.session
+2025-09-16 14:45:58,402 - langsmith.client - DEBUG - Closing Client.session
+2025-09-16 14:47:12,592 - root - INFO - --- 🚀 Starting Initial Run ---
+2025-09-16 14:47:12,592 - root - INFO - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-16 14:47:12,613 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.smith.langchain.com:443
+2025-09-16 14:47:12,738 - root - INFO - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-16 14:47:12,739 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_26204\source_repo...
+2025-09-16 14:47:12,930 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "GET /info HTTP/11" 200 773
+2025-09-16 14:47:13,320 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:47:14,979 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-16 14:47:14,980 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_26204\docs_repo...
+2025-09-16 14:47:17,743 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-16 14:47:17,745 - root - INFO -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-16 14:47:18,313 - root - INFO - --- 🧭 Making a decision based on repository state ---
+2025-09-16 14:47:18,313 - root - INFO -   [DECISION] -> Path: Initial Documentation
+2025-09-16 14:47:18,318 - root - INFO - --- 🧠 Starting Documentation Generator Node (File-by-File) ---
+2025-09-16 14:47:18,320 - root - INFO - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-16 14:47:18,320 - root - WARNING - No documentation snippets/content to update. Skipping.
+2025-09-16 14:47:18,323 - root - INFO -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-16 14:47:18,324 - root - INFO - --- 🧹 Cleaning up temporary directories ---
+2025-09-16 14:47:18,377 - root - WARNING - Cleanup failed on attempt 1/5. Retrying in 1 second...
+2025-09-16 14:47:18,714 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:47:19,447 - root - WARNING - Cleanup failed on attempt 2/5. Retrying in 1 second...
+2025-09-16 14:47:20,506 - root - INFO - Cleanup complete.
+2025-09-16 14:47:20,507 - root - INFO - --- ✅ Initial Documentation Generation Complete ---
+2025-09-16 14:47:20,507 - root - INFO - --- 🔄 Starting Continuous Polling Mode (Interval: 5 seconds) ---
+2025-09-16 14:47:20,508 - root - INFO - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-16 14:47:20,511 - root - INFO - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-16 14:47:20,512 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_26204\source_repo...
+2025-09-16 14:47:20,870 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:47:22,565 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-16 14:47:22,565 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_26204\docs_repo...
+2025-09-16 14:47:24,889 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-16 14:47:24,891 - root - INFO -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-16 14:47:24,892 - root - INFO - --- 🧭 Making a decision based on repository state ---
+2025-09-16 14:47:24,894 - root - INFO -   [DECISION] -> Path: Incremental Update
+2025-09-16 14:47:24,902 - root - INFO - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-16 14:47:25,121 - root - INFO -   [DIFF] Comparing commits from HEAD~1 to 896743a293e45f86d0485578dd7bafb802f65980
+2025-09-16 14:47:25,121 - root - INFO - Getting git diff between HEAD~1 and 896743a293e45f86d0485578dd7bafb802f65980 in temp_run_26204\source_repo...
+2025-09-16 14:47:25,295 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:47:25,335 - root - INFO - Successfully retrieved git diff.
+2025-09-16 14:47:25,345 - root - INFO - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-16 14:47:25,713 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:47:26,286 - root - INFO -   [DIFF] Found 2 changed lines in: New Text Document.py
+2025-09-16 14:47:26,469 - root - INFO -     [MATCH] Detected change in function: New Text Document.py::greet
+2025-09-16 14:47:26,472 - root - INFO - --- ✨ Starting Snippet Generator Node ---
+2025-09-16 14:47:26,472 - root - INFO - Sending prompt to Gemini model...
+2025-09-16 14:47:26,843 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:47:36,494 - root - INFO - Successfully received response from Gemini.
+2025-09-16 14:47:36,494 - root - INFO -   > Generated snippet for changed block: New Text Document.py::greet
+2025-09-16 14:47:36,496 - root - INFO - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-16 14:47:36,497 - root - INFO -   [MODE] Running in Incremental Update mode (Surgical Update).
+2025-09-16 14:47:36,497 - root - INFO -   [GROUPED] Incremental snippets grouped into 1 target files.
+2025-09-16 14:47:36,497 - root - INFO - Performing surgical update on temp_run_26204\docs_repo\New Text Document.md...
+2025-09-16 14:47:36,500 - root - INFO - Updating existing block for New Text Document.py::greet in temp_run_26204\docs_repo\New Text Document.md.
+2025-09-16 14:47:36,510 - root - INFO - Successfully updated temp_run_26204\docs_repo\New Text Document.md.
+2025-09-16 14:47:36,512 - root - INFO -   [SUCCESS] Surgically updated: temp_run_26204\docs_repo\New Text Document.md
+2025-09-16 14:47:36,513 - root - INFO - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-16 14:47:36,513 - root - INFO - Committing changes in temp_run_26204\docs_repo...
+2025-09-16 14:47:36,864 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:47:41,985 - root - INFO - Successfully committed and pushed changes.
+2025-09-16 14:47:41,986 - root - INFO -   [SUCCESS] Pushed changes to docs repository with message: 'docs: Automated update for commit 896743a'
+2025-09-16 14:47:41,986 - root - INFO - --- Documentation Update Node Finished ---
+2025-09-16 14:47:41,991 - root - INFO -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-16 14:47:41,992 - root - INFO - --- 🧹 Cleaning up temporary directories ---
+2025-09-16 14:47:42,084 - root - INFO - Cleanup complete.
+2025-09-16 14:47:42,085 - root - INFO - --- 😴 Sleeping for 5 seconds... Press Ctrl+C to stop. ---
+2025-09-16 14:47:42,345 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:47:47,100 - root - INFO - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-16 14:47:47,103 - root - INFO - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-16 14:47:47,104 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_26204\source_repo...
+2025-09-16 14:47:47,477 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:47:49,003 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-16 14:47:49,003 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_26204\docs_repo...
+2025-09-16 14:47:50,943 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-16 14:47:50,944 - root - INFO -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-16 14:47:50,946 - root - INFO - --- 🧭 Making a decision based on repository state ---
+2025-09-16 14:47:50,947 - root - INFO -   [DECISION] -> Path: Incremental Update
+2025-09-16 14:47:50,950 - root - INFO - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-16 14:47:51,110 - root - INFO -   [DIFF] Comparing commits from HEAD~1 to 896743a293e45f86d0485578dd7bafb802f65980
+2025-09-16 14:47:51,110 - root - INFO - Getting git diff between HEAD~1 and 896743a293e45f86d0485578dd7bafb802f65980 in temp_run_26204\source_repo...
+2025-09-16 14:47:51,272 - root - INFO - Successfully retrieved git diff.
+2025-09-16 14:47:51,282 - root - INFO - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-16 14:47:51,479 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:47:51,494 - root - INFO -   [DIFF] Found 2 changed lines in: New Text Document.py
+2025-09-16 14:47:51,666 - root - INFO -     [MATCH] Detected change in function: New Text Document.py::greet
+2025-09-16 14:47:51,669 - root - INFO - --- ✨ Starting Snippet Generator Node ---
+2025-09-16 14:47:51,669 - root - INFO - Sending prompt to Gemini model...
+2025-09-16 14:47:51,852 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:47:52,231 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:48:02,133 - root - INFO - Successfully received response from Gemini.
+2025-09-16 14:48:02,134 - root - INFO -   > Generated snippet for changed block: New Text Document.py::greet
+2025-09-16 14:48:02,135 - root - INFO - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-16 14:48:02,135 - root - INFO -   [MODE] Running in Incremental Update mode (Surgical Update).
+2025-09-16 14:48:02,135 - root - INFO -   [GROUPED] Incremental snippets grouped into 1 target files.
+2025-09-16 14:48:02,136 - root - INFO - Performing surgical update on temp_run_26204\docs_repo\New Text Document.md...
+2025-09-16 14:48:02,141 - root - INFO - Updating existing block for New Text Document.py::greet in temp_run_26204\docs_repo\New Text Document.md.
+2025-09-16 14:48:15,020 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:48:30,553 - root - INFO - Successfully updated temp_run_26204\docs_repo\New Text Document.md.
+2025-09-16 14:48:30,682 - root - INFO -   [SUCCESS] Surgically updated: temp_run_26204\docs_repo\New Text Document.md
+2025-09-16 14:48:30,683 - root - INFO - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-16 14:48:30,683 - root - INFO - Committing changes in temp_run_26204\docs_repo...
+2025-09-16 14:49:17,533 - root - ERROR - Git commit and push failed: None
+2025-09-16 14:49:17,534 - root - ERROR -   [FAILED] Could not commit and push changes to docs repo. Error: argument of type 'NoneType' is not iterable
+Traceback (most recent call last):
+  File "c:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy\src\tools\git_operations.py", line 105, in commit_and_push_changes
+    subprocess.run(['git', '-C', str(repo_path), 'push'], check=True)
+  File "C:\Users\PRATEEK G\miniconda3\envs\musicbot\lib\subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', '-C', 'temp_run_26204\\docs_repo', 'push']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy\src\agents\doc_updater.py", line 74, in doc_updater
+    git_operations.commit_and_push_changes(docs_repo_path, commit_message)
+  File "c:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy\src\tools\git_operations.py", line 111, in commit_and_push_changes
+    if "nothing to commit" in e.stderr:
+TypeError: argument of type 'NoneType' is not iterable
+2025-09-16 14:49:17,562 - root - ERROR -   [ERROR] Workflow failed: Failed to push documentation changes to the remote repository.
+2025-09-16 14:49:17,563 - root - INFO - --- 🧹 Cleaning up temporary directories ---
+2025-09-16 14:49:17,945 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:49:17,982 - root - INFO - Cleanup complete.
+2025-09-16 14:49:17,982 - root - INFO - --- 😴 Sleeping for 5 seconds... Press Ctrl+C to stop. ---
+2025-09-16 14:49:22,996 - root - INFO - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-16 14:49:23,004 - root - INFO - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-16 14:49:23,005 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_26204\source_repo...
+2025-09-16 14:49:23,354 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:49:24,975 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-16 14:49:24,976 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_26204\docs_repo...
+2025-09-16 14:49:27,063 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-16 14:49:27,067 - root - INFO -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-16 14:49:27,070 - root - INFO - --- 🧭 Making a decision based on repository state ---
+2025-09-16 14:49:27,074 - root - INFO -   [DECISION] -> Path: Incremental Update
+2025-09-16 14:49:27,079 - root - INFO - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-16 14:49:27,364 - root - INFO -   [DIFF] Comparing commits from HEAD~1 to 896743a293e45f86d0485578dd7bafb802f65980
+2025-09-16 14:49:27,365 - root - INFO - Getting git diff between HEAD~1 and 896743a293e45f86d0485578dd7bafb802f65980 in temp_run_26204\source_repo...
+2025-09-16 14:49:27,439 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:49:27,647 - root - INFO - Successfully retrieved git diff.
+2025-09-16 14:49:27,657 - root - INFO - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-16 14:49:27,918 - root - INFO -   [DIFF] Found 2 changed lines in: New Text Document.py
+2025-09-16 14:49:28,108 - root - INFO -     [MATCH] Detected change in function: New Text Document.py::greet
+2025-09-16 14:49:28,111 - root - INFO - --- ✨ Starting Snippet Generator Node ---
+2025-09-16 14:49:28,112 - root - INFO - Sending prompt to Gemini model...
+2025-09-16 14:49:28,208 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:49:28,578 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:49:37,712 - root - INFO - Successfully received response from Gemini.
+2025-09-16 14:49:37,712 - root - INFO -   > Generated snippet for changed block: New Text Document.py::greet
+2025-09-16 14:49:37,713 - root - INFO - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-16 14:49:37,714 - root - INFO -   [MODE] Running in Incremental Update mode (Surgical Update).
+2025-09-16 14:49:37,714 - root - INFO -   [GROUPED] Incremental snippets grouped into 1 target files.
+2025-09-16 14:49:37,714 - root - INFO - Performing surgical update on temp_run_26204\docs_repo\New Text Document.md...
+2025-09-16 14:49:37,719 - root - INFO - Updating existing block for New Text Document.py::greet in temp_run_26204\docs_repo\New Text Document.md.
+2025-09-16 14:49:44,421 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:49:53,993 - root - INFO - Successfully updated temp_run_26204\docs_repo\New Text Document.md.
+2025-09-16 14:49:54,109 - root - INFO -   [SUCCESS] Surgically updated: temp_run_26204\docs_repo\New Text Document.md
+2025-09-16 14:49:54,109 - root - INFO - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-16 14:49:54,110 - root - INFO - Committing changes in temp_run_26204\docs_repo...
+2025-09-16 14:50:39,175 - root - ERROR - Git commit and push failed: None
+2025-09-16 14:50:39,176 - root - ERROR -   [FAILED] Could not commit and push changes to docs repo. Error: argument of type 'NoneType' is not iterable
+Traceback (most recent call last):
+  File "c:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy\src\tools\git_operations.py", line 105, in commit_and_push_changes
+    subprocess.run(['git', '-C', str(repo_path), 'push'], check=True)
+  File "C:\Users\PRATEEK G\miniconda3\envs\musicbot\lib\subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', '-C', 'temp_run_26204\\docs_repo', 'push']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy\src\agents\doc_updater.py", line 74, in doc_updater
+    git_operations.commit_and_push_changes(docs_repo_path, commit_message)
+  File "c:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy\src\tools\git_operations.py", line 111, in commit_and_push_changes
+    if "nothing to commit" in e.stderr:
+TypeError: argument of type 'NoneType' is not iterable
+2025-09-16 14:50:39,180 - root - ERROR -   [ERROR] Workflow failed: Failed to push documentation changes to the remote repository.
+2025-09-16 14:50:39,180 - root - INFO - --- 🧹 Cleaning up temporary directories ---
+2025-09-16 14:50:39,565 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:50:39,663 - root - INFO - Cleanup complete.
+2025-09-16 14:50:39,664 - root - INFO - --- 😴 Sleeping for 5 seconds... Press Ctrl+C to stop. ---
+2025-09-16 14:50:44,666 - root - INFO - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-16 14:50:44,668 - root - INFO - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-16 14:50:44,669 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_26204\source_repo...
+2025-09-16 14:50:45,035 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:50:46,578 - root - INFO - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-16 14:50:46,579 - root - INFO - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_26204\docs_repo...
+2025-09-16 14:50:47,174 - root - INFO - 
+--- 🛑 User interrupted. Shutting down the agent. ---
+2025-09-16 14:50:47,523 - urllib3.connectionpool - DEBUG - https://api.smith.langchain.com:443 "POST /runs/multipart HTTP/11" 202 34
+2025-09-16 14:50:47,526 - langsmith.client - DEBUG - Closing Client.session
+2025-09-16 14:50:47,547 - langsmith.client - DEBUG - Closing Client.session

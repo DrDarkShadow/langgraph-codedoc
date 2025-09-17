@@ -1,0 +1,18 @@
+2025-09-16 15:06:47 - app - ERROR - commit_and_push_changes:109 - Git commit and push failed: None
+2025-09-16 15:06:47 - app - ERROR - doc_updater:77 -   [FAILED] Could not commit and push changes to docs repo. Error: argument of type 'NoneType' is not iterable
+Traceback (most recent call last):
+  File "C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy\src\tools\git_operations.py", line 105, in commit_and_push_changes
+    subprocess.run(['git', '-C', str(repo_path), 'push'], check=True)
+  File "C:\Users\PRATEEK G\miniconda3\envs\musicbot\lib\subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', '-C', 'temp_run_26368\\docs_repo', 'push']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy\src\agents\doc_updater.py", line 74, in doc_updater
+    git_operations.commit_and_push_changes(docs_repo_path, commit_message)
+  File "C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy\src\tools\git_operations.py", line 111, in commit_and_push_changes
+    if "nothing to commit" in e.stderr:
+TypeError: argument of type 'NoneType' is not iterable
+2025-09-16 15:06:47 - app - ERROR - run_pipeline:228 -   [ERROR] Workflow failed: Failed to push documentation changes to the remote repository.
