@@ -865,3 +865,1577 @@ TypeError: argument of type 'NoneType' is not iterable
 2025-09-17 16:41:21 - app - INFO - cleanup_temp_directories:214 - ✅ All temporary directories cleaned up successfully.
 2025-09-17 16:41:21 - app - INFO - main:281 - --- ✅ Initial Documentation Generation Complete ---
 2025-09-17 16:41:21 - app - INFO - main:342 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-17 17:34:18 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-17 17:34:18 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-17 17:34:18 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-17 17:34:18 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-17 17:34:42 - app - INFO - main:260 - --- 🔧 Building LangGraph workflow ---
+2025-09-17 17:34:44 - app - INFO - main:262 - --- ✅ Graph built successfully ---
+2025-09-17 17:34:44 - app - INFO - main:265 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-17 17:34:44 - app - INFO - run_pipeline:223 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-17 17:34:44 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-17 17:34:44 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_19316\source_repo...
+2025-09-17 17:34:47 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-17 17:34:47 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_19316\docs_repo...
+2025-09-17 17:34:49 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-17 17:34:49 - app - INFO - initial_clone_and_read:43 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-17 17:34:49 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-17 17:34:49 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-17 17:34:49 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-17 17:34:49 - app - INFO - git_monitor:46 -   [INFO] No new commits found. Nothing to update.
+2025-09-17 17:34:49 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-17 17:34:49 - app - INFO - diff_parser:72 -   [INFO] No diff content to parse. Skipping.
+2025-09-17 17:34:49 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-17 17:34:49 - app - WARNING - snippet_generator:16 - No changed blocks to document. Skipping.
+2025-09-17 17:34:49 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-17 17:34:49 - app - WARNING - doc_updater:28 - No documentation snippets/content to update. Skipping.
+2025-09-17 17:34:49 - app - INFO - run_pipeline:234 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-17 17:34:49 - app - INFO - cleanup_temp_directories:192 - --- 🧹 Cleaning up temporary source directory ---
+2025-09-17 17:34:49 - app - INFO - robust_rmtree:80 - Attempting to remove directory: temp_run_19316\source_repo
+2025-09-17 17:34:51 - app - INFO - robust_rmtree:99 - Successfully removed directory: temp_run_19316\source_repo
+2025-09-17 17:34:51 - app - INFO - cleanup_temp_directories:199 - --- 🧹 Cleaning up temporary docs directory ---
+2025-09-17 17:34:51 - app - INFO - robust_rmtree:80 - Attempting to remove directory: temp_run_19316\docs_repo
+2025-09-17 17:34:52 - app - INFO - robust_rmtree:99 - Successfully removed directory: temp_run_19316\docs_repo
+2025-09-17 17:34:52 - app - INFO - cleanup_temp_directories:209 - Removed empty parent directory: temp_run_19316
+2025-09-17 17:34:52 - app - INFO - cleanup_temp_directories:214 - ✅ All temporary directories cleaned up successfully.
+2025-09-17 17:34:52 - app - INFO - main:281 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-17 17:34:52 - app - INFO - main:342 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-17 17:49:58 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-17 17:49:58 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-17 17:49:58 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-17 17:49:58 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-17 17:50:15 - app - INFO - main:260 - --- 🔧 Building LangGraph workflow ---
+2025-09-17 17:50:17 - app - INFO - main:262 - --- ✅ Graph built successfully ---
+2025-09-17 17:50:17 - app - INFO - main:265 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-17 17:50:17 - app - INFO - run_pipeline:223 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-17 17:50:17 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-17 17:50:17 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_8632\source_repo...
+2025-09-17 17:50:20 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-17 17:50:20 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_8632\docs_repo...
+2025-09-17 17:50:22 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-17 17:50:22 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-17 17:50:22 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-17 17:50:22 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-17 17:50:22 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-17 17:50:22 - app - INFO - git_monitor:46 -   [INFO] No new commits found. Nothing to update.
+2025-09-17 17:50:22 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-17 17:50:22 - app - INFO - diff_parser:72 -   [INFO] No diff content to parse. Skipping.
+2025-09-17 17:50:22 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-17 17:50:22 - app - WARNING - snippet_generator:16 - No changed blocks to document. Skipping.
+2025-09-17 17:50:22 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-17 17:50:22 - app - WARNING - doc_updater:28 - No documentation snippets/content to update. Skipping.
+2025-09-17 17:50:22 - app - INFO - run_pipeline:234 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-17 17:50:22 - app - INFO - cleanup_temp_directories:192 - --- 🧹 Cleaning up temporary source directory ---
+2025-09-17 17:50:22 - app - INFO - robust_rmtree:80 - Attempting to remove directory: temp_run_8632\source_repo
+2025-09-17 17:50:24 - app - INFO - robust_rmtree:99 - Successfully removed directory: temp_run_8632\source_repo
+2025-09-17 17:50:24 - app - INFO - cleanup_temp_directories:199 - --- 🧹 Cleaning up temporary docs directory ---
+2025-09-17 17:50:24 - app - INFO - robust_rmtree:80 - Attempting to remove directory: temp_run_8632\docs_repo
+2025-09-17 17:50:25 - app - INFO - robust_rmtree:99 - Successfully removed directory: temp_run_8632\docs_repo
+2025-09-17 17:50:25 - app - INFO - cleanup_temp_directories:209 - Removed empty parent directory: temp_run_8632
+2025-09-17 17:50:25 - app - INFO - cleanup_temp_directories:214 - ✅ All temporary directories cleaned up successfully.
+2025-09-17 17:50:25 - app - INFO - main:281 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-17 17:50:25 - app - INFO - main:342 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-17 17:51:46 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-17 17:51:46 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-17 17:51:46 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-17 17:51:46 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-17 17:51:59 - app - INFO - main:260 - --- 🔧 Building LangGraph workflow ---
+2025-09-17 17:52:01 - app - INFO - main:262 - --- ✅ Graph built successfully ---
+2025-09-17 17:52:01 - app - INFO - main:265 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-17 17:52:01 - app - INFO - run_pipeline:223 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-17 17:52:01 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-17 17:52:01 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_12540\source_repo...
+2025-09-17 17:52:03 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-17 17:52:03 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_12540\docs_repo...
+2025-09-17 17:52:05 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-17 17:52:05 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-17 17:52:05 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-17 17:52:05 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-17 17:52:05 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-17 17:52:06 - app - INFO - git_monitor:46 -   [INFO] No new commits found. Nothing to update.
+2025-09-17 17:52:06 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-17 17:52:06 - app - INFO - diff_parser:72 -   [INFO] No diff content to parse. Skipping.
+2025-09-17 17:52:06 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-17 17:52:06 - app - WARNING - snippet_generator:16 - No changed blocks to document. Skipping.
+2025-09-17 17:52:06 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-17 17:52:06 - app - WARNING - doc_updater:28 - No documentation snippets/content to update. Skipping.
+2025-09-17 17:52:06 - app - INFO - run_pipeline:234 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-17 17:52:06 - app - INFO - main:281 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-17 17:52:06 - app - INFO - main:342 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-17 17:54:24 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-17 17:54:24 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-17 17:54:24 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-17 17:54:24 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-17 17:54:35 - app - INFO - main:260 - --- 🔧 Building LangGraph workflow ---
+2025-09-17 17:54:36 - app - INFO - main:262 - --- ✅ Graph built successfully ---
+2025-09-17 17:54:36 - app - INFO - main:265 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-17 17:54:36 - app - INFO - run_pipeline:223 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-17 17:54:37 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-17 17:54:37 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_28344\source_repo...
+2025-09-17 17:54:39 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-17 17:54:39 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_28344\docs_repo...
+2025-09-17 17:54:41 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-17 17:54:41 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_28344\docs_repo\hello.docx
+2025-09-17 17:54:43 - app - ERROR - convert_docx_to_md:16 - Error converting temp_run_28344\docs_repo\hello.docx: Pandoc died with exitcode "63" during conversion: couldn't unpack docx container: Did not find end of central directory signature
+
+2025-09-17 17:54:43 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-17 17:54:43 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-17 17:54:43 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-17 17:54:43 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-17 17:54:43 - app - INFO - git_monitor:46 -   [INFO] No new commits found. Nothing to update.
+2025-09-17 17:54:43 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-17 17:54:43 - app - INFO - diff_parser:72 -   [INFO] No diff content to parse. Skipping.
+2025-09-17 17:54:43 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-17 17:54:43 - app - WARNING - snippet_generator:16 - No changed blocks to document. Skipping.
+2025-09-17 17:54:43 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-17 17:54:43 - app - WARNING - doc_updater:28 - No documentation snippets/content to update. Skipping.
+2025-09-17 17:54:43 - app - INFO - run_pipeline:234 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-17 17:54:43 - app - INFO - main:281 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-17 17:54:43 - app - INFO - main:342 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-17 17:56:13 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-17 17:56:13 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-17 17:56:13 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-17 17:56:13 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-17 17:56:24 - app - INFO - main:260 - --- 🔧 Building LangGraph workflow ---
+2025-09-17 17:56:25 - app - INFO - main:262 - --- ✅ Graph built successfully ---
+2025-09-17 17:56:25 - app - INFO - main:265 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-17 17:56:25 - app - INFO - run_pipeline:223 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-17 17:56:25 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-17 17:56:25 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_13928\source_repo...
+2025-09-17 17:56:28 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-17 17:56:28 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_13928\docs_repo...
+2025-09-17 17:56:30 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-17 17:56:30 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_13928\docs_repo\hello.docx
+2025-09-17 17:56:30 - app - ERROR - convert_docx_to_md:16 - Error converting temp_run_13928\docs_repo\hello.docx: Pandoc died with exitcode "63" during conversion: couldn't unpack docx container: Did not find end of central directory signature
+
+2025-09-17 17:56:30 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-17 17:56:30 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-17 17:56:30 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-17 17:56:30 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-17 17:56:30 - app - INFO - git_monitor:46 -   [INFO] No new commits found. Nothing to update.
+2025-09-17 17:56:30 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-17 17:56:30 - app - INFO - diff_parser:72 -   [INFO] No diff content to parse. Skipping.
+2025-09-17 17:56:30 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-17 17:56:30 - app - WARNING - snippet_generator:16 - No changed blocks to document. Skipping.
+2025-09-17 17:56:30 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-17 17:56:30 - app - WARNING - doc_updater:28 - No documentation snippets/content to update. Skipping.
+2025-09-17 17:56:30 - app - INFO - run_pipeline:234 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-17 17:56:30 - app - INFO - main:281 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-17 17:56:30 - app - INFO - main:342 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-17 17:58:44 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-17 17:58:44 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-17 17:58:44 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-17 17:58:44 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-17 17:58:54 - app - INFO - main:260 - --- 🔧 Building LangGraph workflow ---
+2025-09-17 17:58:56 - app - INFO - main:262 - --- ✅ Graph built successfully ---
+2025-09-17 17:58:56 - app - INFO - main:265 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-17 17:58:56 - app - INFO - run_pipeline:223 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-17 17:58:56 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-17 17:58:56 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_22188\source_repo...
+2025-09-17 17:58:58 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-17 17:58:58 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_22188\docs_repo...
+2025-09-17 17:59:00 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-17 17:59:00 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_22188\docs_repo\hello.docx
+2025-09-17 17:59:01 - app - ERROR - convert_docx_to_md:16 - Error converting temp_run_22188\docs_repo\hello.docx: Pandoc died with exitcode "63" during conversion: couldn't unpack docx container: Did not find end of central directory signature
+
+2025-09-17 17:59:01 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-17 17:59:01 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-17 17:59:01 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-17 17:59:01 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-17 17:59:01 - app - INFO - git_monitor:46 -   [INFO] No new commits found. Nothing to update.
+2025-09-17 17:59:01 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-17 17:59:01 - app - INFO - diff_parser:72 -   [INFO] No diff content to parse. Skipping.
+2025-09-17 17:59:01 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-17 17:59:01 - app - WARNING - snippet_generator:16 - No changed blocks to document. Skipping.
+2025-09-17 17:59:01 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-17 17:59:01 - app - WARNING - doc_updater:28 - No documentation snippets/content to update. Skipping.
+2025-09-17 17:59:01 - app - INFO - run_pipeline:234 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-17 17:59:01 - app - INFO - main:281 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-17 17:59:01 - app - INFO - main:342 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-18 11:27:06 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-18 11:27:06 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-18 11:27:06 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-18 11:27:06 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-18 11:29:15 - app - INFO - main:260 - --- 🔧 Building LangGraph workflow ---
+2025-09-18 11:29:15 - app - INFO - main:262 - --- ✅ Graph built successfully ---
+2025-09-18 11:29:15 - app - INFO - main:265 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-18 11:29:15 - app - INFO - run_pipeline:223 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-18 11:29:16 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-18 11:29:16 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_28144\source_repo...
+2025-09-18 11:29:16 - app - ERROR - clone_repo:33 - Failed to clone repository: https://github.com/DrDarkShadow/temp_useless.git
+2025-09-18 11:29:16 - app - ERROR - clone_repo:34 - Git Error: Cloning into 'temp_run_28144\source_repo'...
+fatal: unable to access 'https://github.com/DrDarkShadow/temp_useless.git/': Could not resolve host: github.com
+
+2025-09-18 11:29:16 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-18 11:29:16 - app - INFO - decide_workflow:19 -   [DECISION] -> Path: Initial Documentation
+2025-09-18 11:29:16 - app - INFO - document_generator:14 - --- 🧠 Starting Documentation Generator Node (File-by-File) ---
+2025-09-18 11:29:16 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-18 11:29:16 - app - ERROR - doc_updater:24 - Temporary documentation clone directory not set. Cannot update docs.
+2025-09-18 11:29:16 - app - ERROR - run_pipeline:232 -   [ERROR] Workflow failed: Documentation directory path is missing.
+2025-09-18 11:29:16 - app - INFO - main:281 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-18 11:29:16 - app - INFO - main:342 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-18 11:30:30 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-18 11:30:30 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-18 11:30:30 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-18 11:30:30 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-18 11:30:48 - app - INFO - main:260 - --- 🔧 Building LangGraph workflow ---
+2025-09-18 11:30:50 - app - INFO - main:262 - --- ✅ Graph built successfully ---
+2025-09-18 11:30:50 - app - INFO - main:265 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-18 11:30:50 - app - INFO - run_pipeline:223 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-18 11:30:50 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-18 11:30:50 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_12892\source_repo...
+2025-09-18 11:30:52 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-18 11:30:52 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_12892\docs_repo...
+2025-09-18 11:30:54 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-18 11:30:54 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_12892\docs_repo\hello.docx
+2025-09-18 11:30:55 - app - ERROR - convert_docx_to_md:16 - Error converting temp_run_12892\docs_repo\hello.docx: Pandoc died with exitcode "63" during conversion: couldn't unpack docx container: Did not find end of central directory signature
+
+2025-09-18 11:30:55 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-18 11:30:55 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-18 11:30:55 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-18 11:30:55 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-18 11:30:55 - app - INFO - git_monitor:46 -   [INFO] No new commits found. Nothing to update.
+2025-09-18 11:30:55 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-18 11:30:55 - app - INFO - diff_parser:72 -   [INFO] No diff content to parse. Skipping.
+2025-09-18 11:30:55 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-18 11:30:55 - app - WARNING - snippet_generator:16 - No changed blocks to document. Skipping.
+2025-09-18 11:30:55 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-18 11:30:55 - app - WARNING - doc_updater:28 - No documentation snippets/content to update. Skipping.
+2025-09-18 11:30:55 - app - INFO - run_pipeline:234 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-18 11:30:55 - app - INFO - main:281 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-18 11:30:55 - app - INFO - main:342 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-18 11:33:36 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-18 11:33:36 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-18 11:33:36 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-18 11:33:36 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-18 11:34:34 - app - INFO - main:260 - --- 🔧 Building LangGraph workflow ---
+2025-09-18 11:34:36 - app - INFO - main:262 - --- ✅ Graph built successfully ---
+2025-09-18 11:34:36 - app - INFO - main:265 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-18 11:34:36 - app - INFO - run_pipeline:223 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-18 11:34:36 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-18 11:34:36 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_30408\source_repo...
+2025-09-18 11:34:39 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-18 11:34:39 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_30408\docs_repo...
+2025-09-18 11:34:42 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-18 11:34:42 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_30408\docs_repo\hello.docx
+2025-09-18 11:34:43 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_30408\docs_repo\hello.docx to Markdown.
+2025-09-18 11:34:43 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-18 11:34:43 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-18 11:34:43 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-18 11:34:43 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-18 11:34:43 - app - INFO - git_monitor:46 -   [INFO] No new commits found. Nothing to update.
+2025-09-18 11:34:43 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-18 11:34:43 - app - INFO - diff_parser:72 -   [INFO] No diff content to parse. Skipping.
+2025-09-18 11:34:43 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-18 11:34:43 - app - WARNING - snippet_generator:16 - No changed blocks to document. Skipping.
+2025-09-18 11:34:43 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-18 11:34:43 - app - WARNING - doc_updater:28 - No documentation snippets/content to update. Skipping.
+2025-09-18 11:34:43 - app - INFO - run_pipeline:234 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-18 11:34:43 - app - INFO - main:281 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-18 11:34:43 - app - INFO - main:342 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-18 11:47:31 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-18 11:47:31 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-18 11:47:31 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-18 11:47:31 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-18 11:47:44 - app - INFO - main:260 - --- 🔧 Building LangGraph workflow ---
+2025-09-18 11:47:45 - app - INFO - main:262 - --- ✅ Graph built successfully ---
+2025-09-18 11:47:45 - app - INFO - main:265 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-18 11:47:45 - app - INFO - run_pipeline:223 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-18 11:47:45 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-18 11:47:45 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_8296\source_repo...
+2025-09-18 11:47:48 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-18 11:47:48 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_8296\docs_repo...
+2025-09-18 11:47:50 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-18 11:47:50 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_8296\docs_repo\hello.docx
+2025-09-18 11:47:50 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_8296\docs_repo\hello.docx to Markdown.
+2025-09-18 11:47:50 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-18 11:47:50 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-18 11:47:50 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-18 11:47:50 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-18 11:47:50 - app - INFO - git_monitor:54 -   [DIFF] Comparing commits from a523ea3ab4edb6d9fadae2f7d9da27e457262dcd to 1325923a4434eb5fbf83a513d3e0e952a2494ca2
+2025-09-18 11:47:50 - app - INFO - get_git_diff:50 - Getting git diff between a523ea3ab4edb6d9fadae2f7d9da27e457262dcd and 1325923a4434eb5fbf83a513d3e0e952a2494ca2 in temp_run_8296\source_repo...
+2025-09-18 11:47:51 - app - INFO - get_git_diff:57 - Successfully retrieved git diff.
+2025-09-18 11:47:51 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-18 11:47:52 - app - INFO - diff_parser:106 -   [DIFF] Found 17 changed lines in: code_monitor/main.py
+2025-09-18 11:47:52 - app - INFO - diff_parser:136 -     [MATCH] Detected change in function: code_monitor/main.py::sub_numbers
+2025-09-18 11:47:52 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-18 11:47:52 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-18 11:48:03 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-18 11:48:03 - app - INFO - snippet_generator:38 -   > Generated snippet for changed block: code_monitor/main.py::sub_numbers
+2025-09-18 11:48:03 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-18 11:48:03 - app - INFO - doc_updater:32 -   [MODE] Running in Incremental Update mode (Surgical Update).
+2025-09-18 11:48:03 - app - INFO - perform_surgical_update:20 - Performing surgical update on temp_run_8296\docs_repo\code_monitor\markdown\main.md...
+2025-09-18 11:48:03 - app - INFO - perform_surgical_update:41 -     [APPEND] Appending new block for code_monitor/main.py::sub_numbers
+2025-09-18 11:48:03 - app - INFO - perform_surgical_update:45 -   [SUCCESS] Surgically updated: temp_run_8296\docs_repo\code_monitor\markdown\main.md
+2025-09-18 11:48:04 - app - INFO - write_word_document:59 -   [SUCCESS] Wrote DOCX file to: temp_run_8296\docs_repo\code_monitor\main.docx
+2025-09-18 11:48:04 - app - INFO - doc_updater:79 - --- Documentation Update Node Finished ---
+2025-09-18 11:48:04 - app - INFO - doc_updater:81 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-18 11:48:04 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_8296\docs_repo...
+2025-09-18 12:01:34 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-18 12:01:34 - app - INFO - doc_updater:89 -   [SUCCESS] Pushed changes to docs repository with message: 'docs: Automated update for commit 1325923'
+2025-09-18 12:01:34 - app - INFO - doc_updater:95 - --- Documentation Update Node Finished ---
+2025-09-18 12:01:34 - app - INFO - run_pipeline:234 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-18 12:01:34 - app - INFO - main:281 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-18 12:01:34 - app - INFO - main:342 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-19 14:57:22 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-19 14:57:22 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-19 14:57:22 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-19 14:57:22 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-19 14:58:03 - app - ERROR - get_local_repo_paths:28 - ❌ Invalid source path. Directory 'https://github.com/DrDarkShadow/temp_useless.git' nahi mili.
+2025-09-19 14:58:03 - app - INFO - main:149 - --- 👋 Agent shutdown poora hua. Alvida! ---
+2025-09-19 15:02:58 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-19 15:02:58 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-19 15:02:58 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-19 15:02:58 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-19 15:03:53 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-19 15:03:53 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-19 15:03:53 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-19 15:03:53 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-19 15:04:06 - app - INFO - main:287 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-19 15:04:06 - app - INFO - main:290 - Initialization poora hua.
+2025-09-19 15:04:06 - app - INFO - main:296 - --- 🔧 Building LangGraph workflow ---
+2025-09-19 15:04:08 - app - INFO - main:298 - --- ✅ Graph built successfully ---
+2025-09-19 15:04:08 - app - INFO - main:301 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-19 15:04:08 - app - INFO - run_pipeline:243 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-19 15:04:08 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-19 15:04:08 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_12008\source_repo...
+2025-09-19 15:04:11 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-19 15:04:11 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_12008\docs_repo...
+2025-09-19 15:04:14 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-19 15:04:14 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-19 15:04:14 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-19 15:04:14 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-19 15:04:14 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-19 15:04:14 - app - INFO - git_monitor:54 -   [DIFF] Comparing commits from 1325923a4434eb5fbf83a513d3e0e952a2494ca2 to a67e0a0f41e0b7d560acd05970e609ac739e9830
+2025-09-19 15:04:14 - app - INFO - get_git_diff:50 - Getting git diff between 1325923a4434eb5fbf83a513d3e0e952a2494ca2 and a67e0a0f41e0b7d560acd05970e609ac739e9830 in temp_run_12008\source_repo...
+2025-09-19 15:04:14 - app - INFO - get_git_diff:57 - Successfully retrieved git diff.
+2025-09-19 15:04:14 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-19 15:04:15 - app - INFO - diff_parser:106 -   [DIFF] Found 4 changed lines in: code_monitor/utils.py
+2025-09-19 15:04:16 - app - INFO - diff_parser:136 -     [MATCH] Detected change in function: code_monitor/utils.py::hello
+2025-09-19 15:04:16 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-19 15:04:16 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-19 15:04:31 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-19 15:04:31 - app - INFO - snippet_generator:38 -   > Generated snippet for changed block: code_monitor/utils.py::hello
+2025-09-19 15:04:31 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-19 15:04:31 - app - INFO - doc_updater:32 -   [MODE] Running in Incremental Update mode (Surgical Update).
+2025-09-19 15:04:31 - app - INFO - perform_surgical_update:20 - Performing surgical update on temp_run_12008\docs_repo\code_monitor\markdown\utils.md...
+2025-09-19 15:04:31 - app - INFO - perform_surgical_update:41 -     [APPEND] Appending new block for code_monitor/utils.py::hello
+2025-09-19 15:04:31 - app - INFO - perform_surgical_update:45 -   [SUCCESS] Surgically updated: temp_run_12008\docs_repo\code_monitor\markdown\utils.md
+2025-09-19 15:04:33 - app - INFO - write_word_document:59 -   [SUCCESS] Wrote DOCX file to: temp_run_12008\docs_repo\code_monitor\utils.docx
+2025-09-19 15:04:33 - app - INFO - doc_updater:79 - --- Documentation Update Node Finished ---
+2025-09-19 15:04:33 - app - INFO - doc_updater:81 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-19 15:04:33 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_12008\docs_repo...
+2025-09-19 15:04:52 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-19 15:04:52 - app - INFO - doc_updater:89 -   [SUCCESS] Pushed changes to docs repository with message: 'docs: Automated update for commit a67e0a0'
+2025-09-19 15:04:52 - app - INFO - doc_updater:95 - --- Documentation Update Node Finished ---
+2025-09-19 15:04:52 - app - INFO - run_pipeline:254 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-19 15:04:53 - app - INFO - cleanup_temp_directories:211 - --- 🧹 Cleaning up temporary source directory ---
+2025-09-19 15:04:53 - app - INFO - robust_rmtree:103 - Directory hatane ki koshish: temp_run_12008\source_repo
+2025-09-19 15:04:55 - app - INFO - robust_rmtree:119 - Directory safaltapoorvak hatayi gayi: temp_run_12008\source_repo
+2025-09-19 15:04:55 - app - INFO - cleanup_temp_directories:218 - --- 🧹 Cleaning up temporary docs directory ---
+2025-09-19 15:04:55 - app - INFO - robust_rmtree:103 - Directory hatane ki koshish: temp_run_12008\docs_repo
+2025-09-19 15:04:56 - app - INFO - robust_rmtree:119 - Directory safaltapoorvak hatayi gayi: temp_run_12008\docs_repo
+2025-09-19 15:04:56 - app - INFO - cleanup_temp_directories:228 - Removed empty parent directory: temp_run_12008
+2025-09-19 15:04:56 - app - INFO - cleanup_temp_directories:233 - ✅ All temporary directories cleaned up successfully.
+2025-09-19 15:04:56 - app - INFO - main:317 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-19 15:04:56 - app - INFO - main:381 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-19 15:16:41 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-19 15:16:41 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-19 15:16:41 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-19 15:16:41 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-19 15:16:54 - app - INFO - main:288 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-19 15:16:54 - app - INFO - main:297 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-19 15:16:54 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_35348\source...
+2025-09-19 15:16:57 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-19 15:16:57 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_init_35348\docs...
+2025-09-19 15:17:00 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-19 15:17:08 - app - INFO - main:311 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-19 15:17:08 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_init_35348
+2025-09-19 15:17:10 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_init_35348
+2025-09-19 15:17:10 - app - ERROR - main:400 - Critical error in main function: Unsupported or undetected language: python
+2025-09-19 15:17:10 - app - INFO - main:403 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-19 15:23:12 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-19 15:23:12 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-19 15:23:12 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-19 15:23:12 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-19 15:23:22 - app - INFO - main:288 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-19 15:23:22 - app - INFO - main:297 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-19 15:23:22 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_38796\source...
+2025-09-19 15:23:25 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-19 15:23:25 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_init_38796\docs...
+2025-09-19 15:23:28 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-19 15:23:33 - app - INFO - main:311 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-19 15:23:33 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_init_38796
+2025-09-19 15:23:35 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_init_38796
+2025-09-19 15:23:35 - app - ERROR - main:400 - Critical error in main function: Unsupported or undetected language: python
+2025-09-19 15:23:35 - app - INFO - main:403 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-19 15:42:41 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-19 15:42:41 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-19 15:42:41 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-19 15:42:41 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-19 15:43:03 - app - INFO - main:288 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-19 15:43:03 - app - INFO - main:297 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-19 15:43:03 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_26536\source...
+2025-09-19 15:43:06 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-19 15:43:06 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_init_26536\docs...
+2025-09-19 15:43:09 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-19 15:43:16 - app - INFO - main:311 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-19 15:43:16 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_init_26536
+2025-09-19 15:43:18 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_init_26536
+2025-09-19 15:43:18 - app - ERROR - main:400 - Critical error in main function: Unsupported or undetected language: python
+2025-09-19 15:43:18 - app - INFO - main:403 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-19 15:46:48 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-19 15:46:48 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-19 15:46:48 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-19 15:46:48 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-19 15:47:11 - app - INFO - main:288 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-19 15:47:11 - app - INFO - main:297 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-19 15:47:11 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_30808\source...
+2025-09-19 15:47:13 - app - INFO - main:311 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-19 15:47:13 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_init_30808
+2025-09-19 15:47:15 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_init_30808
+2025-09-19 15:47:15 - app - INFO - main:389 - 
+--- 🛑 User interrupted during setup. Shutting down. ---
+2025-09-19 15:47:15 - app - INFO - main:394 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-19 15:47:37 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-19 15:47:37 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-19 15:47:37 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-19 15:47:37 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-19 15:47:44 - app - INFO - main:288 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-19 15:47:44 - app - INFO - main:297 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-19 15:47:44 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_22616\source...
+2025-09-19 15:47:46 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-19 15:47:46 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_init_22616\docs...
+2025-09-19 15:47:49 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-19 15:47:57 - app - INFO - main:306 - Initialization poora hua.
+2025-09-19 15:47:57 - app - INFO - main:311 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-19 15:47:57 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_init_22616
+2025-09-19 15:47:59 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_init_22616
+2025-09-19 15:47:59 - app - INFO - main:318 - --- 🔧 Building LangGraph workflow ---
+2025-09-19 15:48:00 - app - INFO - main:320 - --- ✅ Graph built successfully ---
+2025-09-19 15:48:00 - app - INFO - main:323 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-19 15:48:00 - app - INFO - run_pipeline:244 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-19 15:48:00 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-19 15:48:00 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_22616\source_repo...
+2025-09-19 15:48:02 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-19 15:48:02 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_22616\docs_repo...
+2025-09-19 15:48:05 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-19 15:48:05 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-19 15:48:05 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-19 15:48:05 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-19 15:48:05 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-19 15:48:05 - app - INFO - git_monitor:46 -   [INFO] No new commits found. Nothing to update.
+2025-09-19 15:48:05 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-19 15:48:05 - app - INFO - diff_parser:72 -   [INFO] No diff content to parse. Skipping.
+2025-09-19 15:48:05 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-19 15:48:05 - app - WARNING - snippet_generator:16 - No changed blocks to document. Skipping.
+2025-09-19 15:48:05 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-19 15:48:05 - app - WARNING - doc_updater:28 - No documentation snippets/content to update. Skipping.
+2025-09-19 15:48:05 - app - INFO - run_pipeline:255 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-19 15:48:05 - app - INFO - cleanup_temp_directories:212 - --- 🧹 Cleaning up temporary source directory ---
+2025-09-19 15:48:05 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_run_22616\source_repo
+2025-09-19 15:48:06 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_run_22616\source_repo
+2025-09-19 15:48:06 - app - INFO - cleanup_temp_directories:219 - --- 🧹 Cleaning up temporary docs directory ---
+2025-09-19 15:48:06 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_run_22616\docs_repo
+2025-09-19 15:48:08 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_run_22616\docs_repo
+2025-09-19 15:48:08 - app - INFO - cleanup_temp_directories:229 - Removed empty parent directory: temp_run_22616
+2025-09-19 15:48:08 - app - INFO - cleanup_temp_directories:234 - ✅ All temporary directories cleaned up successfully.
+2025-09-19 15:48:08 - app - INFO - main:330 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-19 15:48:08 - app - INFO - main:394 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-19 16:01:47 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-19 16:01:47 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-19 16:01:47 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-19 16:01:47 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-19 16:02:03 - app - INFO - main:288 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-19 16:02:03 - app - INFO - main:297 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-19 16:02:03 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_31204\source...
+2025-09-19 16:02:05 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-19 16:02:05 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_init_31204\docs...
+2025-09-19 16:02:07 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-19 16:02:13 - app - INFO - main:306 - Initialization poora hua.
+2025-09-19 16:02:13 - app - INFO - main:311 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-19 16:02:13 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_init_31204
+2025-09-19 16:02:15 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_init_31204
+2025-09-19 16:02:15 - app - INFO - main:318 - --- 🔧 Building LangGraph workflow ---
+2025-09-19 16:02:16 - app - INFO - main:320 - --- ✅ Graph built successfully ---
+2025-09-19 16:02:16 - app - INFO - main:323 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-19 16:02:16 - app - INFO - run_pipeline:244 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-19 16:02:17 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-19 16:02:17 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_31204\source_repo...
+2025-09-19 16:02:19 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-19 16:02:19 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_31204\docs_repo...
+2025-09-19 16:02:21 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-19 16:02:21 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-19 16:02:21 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-19 16:02:21 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-19 16:02:21 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-19 16:02:22 - app - INFO - git_monitor:54 -   [DIFF] Comparing commits from a67e0a0f41e0b7d560acd05970e609ac739e9830 to ad229a2f33bdf3384b7d8c04d27b32d6a1b2c70d
+2025-09-19 16:02:22 - app - INFO - get_git_diff:50 - Getting git diff between a67e0a0f41e0b7d560acd05970e609ac739e9830 and ad229a2f33bdf3384b7d8c04d27b32d6a1b2c70d in temp_run_31204\source_repo...
+2025-09-19 16:02:22 - app - INFO - get_git_diff:57 - Successfully retrieved git diff.
+2025-09-19 16:02:22 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-19 16:02:22 - app - INFO - diff_parser:106 -   [DIFF] Found 25 changed lines in: code_monitor/utils.py
+2025-09-19 16:02:22 - app - INFO - diff_parser:136 -     [MATCH] Detected change in function: code_monitor/utils.py::calculate_fibonacci
+2025-09-19 16:02:22 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-19 16:02:22 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-19 16:02:37 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-19 16:02:37 - app - INFO - snippet_generator:38 -   > Generated snippet for changed block: code_monitor/utils.py::calculate_fibonacci
+2025-09-19 16:02:37 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-19 16:02:37 - app - INFO - doc_updater:32 -   [MODE] Running in Incremental Update mode (Surgical Update).
+2025-09-19 16:02:37 - app - INFO - perform_surgical_update:20 - Performing surgical update on temp_run_31204\docs_repo\code_monitor\markdown\utils.md...
+2025-09-19 16:02:37 - app - INFO - perform_surgical_update:41 -     [APPEND] Appending new block for code_monitor/utils.py::calculate_fibonacci
+2025-09-19 16:02:37 - app - INFO - perform_surgical_update:45 -   [SUCCESS] Surgically updated: temp_run_31204\docs_repo\code_monitor\markdown\utils.md
+2025-09-19 16:02:38 - app - INFO - write_word_document:59 -   [SUCCESS] Wrote DOCX file to: temp_run_31204\docs_repo\code_monitor\utils.docx
+2025-09-19 16:02:38 - app - INFO - doc_updater:79 - --- Documentation Update Node Finished ---
+2025-09-19 16:02:38 - app - INFO - doc_updater:81 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-19 16:02:38 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_31204\docs_repo...
+2025-09-19 16:02:49 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-19 16:02:49 - app - INFO - doc_updater:89 -   [SUCCESS] Pushed changes to docs repository with message: 'docs: Automated update for commit ad229a2'
+2025-09-19 16:02:49 - app - INFO - doc_updater:95 - --- Documentation Update Node Finished ---
+2025-09-19 16:02:49 - app - INFO - run_pipeline:255 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-19 16:02:49 - app - INFO - cleanup_temp_directories:212 - --- 🧹 Cleaning up temporary source directory ---
+2025-09-19 16:02:49 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_run_31204\source_repo
+2025-09-19 16:02:51 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_run_31204\source_repo
+2025-09-19 16:02:51 - app - INFO - cleanup_temp_directories:219 - --- 🧹 Cleaning up temporary docs directory ---
+2025-09-19 16:02:51 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_run_31204\docs_repo
+2025-09-19 16:02:53 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_run_31204\docs_repo
+2025-09-19 16:02:53 - app - INFO - cleanup_temp_directories:229 - Removed empty parent directory: temp_run_31204
+2025-09-19 16:02:53 - app - INFO - cleanup_temp_directories:234 - ✅ All temporary directories cleaned up successfully.
+2025-09-19 16:02:53 - app - INFO - main:330 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-19 16:02:53 - app - INFO - main:394 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-19 16:50:20 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-19 16:50:20 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-19 16:50:20 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-19 16:50:20 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-19 16:50:35 - app - INFO - main:288 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-19 16:50:35 - app - INFO - main:297 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-19 16:50:35 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_25128\source...
+2025-09-19 16:50:37 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-19 16:50:37 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_init_25128\docs...
+2025-09-19 16:50:40 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-19 16:50:47 - app - INFO - main:311 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-19 16:50:47 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_init_25128
+2025-09-19 16:50:49 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_init_25128
+2025-09-19 16:50:49 - app - ERROR - main:391 - Critical error in main function: Failed to add documents: Failed to save index: [WinError 183] Cannot create a file when that file already exists: 'faiss.index.index' -> 'faiss.index.index.backup'
+2025-09-19 16:50:49 - app - INFO - main:394 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-22 12:04:01 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-22 12:04:01 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-22 12:04:01 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-22 12:04:01 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-22 12:05:13 - app - INFO - main:288 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-22 12:05:13 - app - INFO - main:297 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-22 12:05:13 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_27268\source...
+2025-09-22 12:05:15 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 12:05:15 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo to temp_init_27268\docs...
+2025-09-22 12:05:19 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.
+2025-09-22 12:05:29 - app - INFO - main:306 - Initialization poora hua.
+2025-09-22 12:05:29 - app - INFO - main:311 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-22 12:05:29 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_init_27268
+2025-09-22 12:05:31 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_init_27268
+2025-09-22 12:05:31 - app - INFO - main:318 - --- 🔧 Building LangGraph workflow ---
+2025-09-22 12:05:34 - app - INFO - main:320 - --- ✅ Graph built successfully ---
+2025-09-22 12:05:34 - app - INFO - main:323 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-22 12:05:34 - app - INFO - run_pipeline:244 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-22 12:05:34 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-22 12:05:34 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_27268\source_repo...
+2025-09-22 12:05:36 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 12:05:36 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo to temp_run_27268\docs_repo...
+2025-09-22 12:05:39 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.
+2025-09-22 12:05:39 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-22 12:05:39 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-22 12:05:39 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-22 12:05:39 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-22 12:05:39 - app - INFO - git_monitor:54 -   [DIFF] Comparing commits from ad229a2f33bdf3384b7d8c04d27b32d6a1b2c70d to 46b1c527e7e907806e5b31da999fef993f044df8
+2025-09-22 12:05:39 - app - INFO - get_git_diff:50 - Getting git diff between ad229a2f33bdf3384b7d8c04d27b32d6a1b2c70d and 46b1c527e7e907806e5b31da999fef993f044df8 in temp_run_27268\source_repo...
+2025-09-22 12:05:39 - app - INFO - get_git_diff:57 - Successfully retrieved git diff.
+2025-09-22 12:05:39 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-22 12:05:39 - app - INFO - diff_parser:106 -   [DIFF] Found 25 changed lines in: code_monitor/analyzer.py
+2025-09-22 12:05:39 - app - INFO - diff_parser:132 -     [MATCH] Detected change in class: code_monitor/analyzer.py::RepoAnalyzer
+2025-09-22 12:05:39 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-22 12:05:39 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 12:06:10 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 12:06:10 - app - INFO - snippet_generator:38 -   > Generated snippet for changed block: code_monitor/analyzer.py::RepoAnalyzer
+2025-09-22 12:06:10 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-22 12:06:10 - app - INFO - doc_updater:32 -   [MODE] Running in Incremental Update mode (Surgical Update).
+2025-09-22 12:06:10 - app - INFO - perform_surgical_update:20 - Performing surgical update on temp_run_27268\docs_repo\code_monitor\markdown\analyzer.md...
+2025-09-22 12:06:10 - app - INFO - perform_surgical_update:41 -     [APPEND] Appending new block for code_monitor/analyzer.py::RepoAnalyzer
+2025-09-22 12:06:10 - app - INFO - perform_surgical_update:45 -   [SUCCESS] Surgically updated: temp_run_27268\docs_repo\code_monitor\markdown\analyzer.md
+2025-09-22 12:06:13 - app - INFO - write_word_document:59 -   [SUCCESS] Wrote DOCX file to: temp_run_27268\docs_repo\code_monitor\analyzer.docx
+2025-09-22 12:06:13 - app - INFO - doc_updater:79 - --- Documentation Update Node Finished ---
+2025-09-22 12:06:13 - app - INFO - doc_updater:81 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-22 12:06:13 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_27268\docs_repo...
+2025-09-22 12:06:48 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-22 12:06:48 - app - INFO - doc_updater:89 -   [SUCCESS] Pushed changes to docs repository with message: 'docs: Automated update for commit 46b1c52'
+2025-09-22 12:06:48 - app - INFO - doc_updater:95 - --- Documentation Update Node Finished ---
+2025-09-22 12:06:48 - app - INFO - run_pipeline:255 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-22 12:06:48 - app - INFO - cleanup_temp_directories:212 - --- 🧹 Cleaning up temporary source directory ---
+2025-09-22 12:06:48 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_run_27268\source_repo
+2025-09-22 12:06:50 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_run_27268\source_repo
+2025-09-22 12:06:50 - app - INFO - cleanup_temp_directories:219 - --- 🧹 Cleaning up temporary docs directory ---
+2025-09-22 12:06:50 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_run_27268\docs_repo
+2025-09-22 12:06:52 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_run_27268\docs_repo
+2025-09-22 12:06:52 - app - INFO - cleanup_temp_directories:229 - Removed empty parent directory: temp_run_27268
+2025-09-22 12:06:52 - app - INFO - cleanup_temp_directories:234 - ✅ All temporary directories cleaned up successfully.
+2025-09-22 12:06:52 - app - INFO - main:330 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-22 12:06:52 - app - INFO - main:394 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-22 12:07:33 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-22 12:07:33 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-22 12:07:33 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-22 12:07:33 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-22 12:07:46 - app - INFO - main:288 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-22 12:07:46 - app - INFO - main:297 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-22 12:07:46 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_10320\source...
+2025-09-22 12:07:48 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 12:07:48 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_init_10320\docs...
+2025-09-22 12:07:50 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-22 12:07:56 - app - INFO - main:306 - Initialization poora hua.
+2025-09-22 12:07:56 - app - INFO - main:311 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-22 12:07:56 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_init_10320
+2025-09-22 12:07:57 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_init_10320
+2025-09-22 12:07:57 - app - INFO - main:318 - --- 🔧 Building LangGraph workflow ---
+2025-09-22 12:07:58 - app - INFO - main:320 - --- ✅ Graph built successfully ---
+2025-09-22 12:07:58 - app - INFO - main:323 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-22 12:07:58 - app - INFO - run_pipeline:244 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-22 12:07:58 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-22 12:07:58 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_10320\source_repo...
+2025-09-22 12:08:00 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 12:08:00 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo.git to temp_run_10320\docs_repo...
+2025-09-22 12:08:02 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo.git.
+2025-09-22 12:08:02 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-22 12:08:02 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-22 12:08:02 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-22 12:08:02 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-22 12:08:02 - app - INFO - git_monitor:46 -   [INFO] No new commits found. Nothing to update.
+2025-09-22 12:08:02 - app - INFO - diff_parser:66 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-22 12:08:02 - app - INFO - diff_parser:72 -   [INFO] No diff content to parse. Skipping.
+2025-09-22 12:08:02 - app - INFO - snippet_generator:12 - --- ✨ Starting Snippet Generator Node ---
+2025-09-22 12:08:02 - app - WARNING - snippet_generator:16 - No changed blocks to document. Skipping.
+2025-09-22 12:08:02 - app - INFO - doc_updater:15 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-22 12:08:02 - app - WARNING - doc_updater:28 - No documentation snippets/content to update. Skipping.
+2025-09-22 12:08:02 - app - INFO - run_pipeline:255 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-22 12:08:02 - app - INFO - cleanup_temp_directories:212 - --- 🧹 Cleaning up temporary source directory ---
+2025-09-22 12:08:02 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_run_10320\source_repo
+2025-09-22 12:08:04 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_run_10320\source_repo
+2025-09-22 12:08:04 - app - INFO - cleanup_temp_directories:219 - --- 🧹 Cleaning up temporary docs directory ---
+2025-09-22 12:08:04 - app - INFO - robust_rmtree:104 - Directory hatane ki koshish: temp_run_10320\docs_repo
+2025-09-22 12:08:05 - app - INFO - robust_rmtree:120 - Directory safaltapoorvak hatayi gayi: temp_run_10320\docs_repo
+2025-09-22 12:08:05 - app - INFO - cleanup_temp_directories:229 - Removed empty parent directory: temp_run_10320
+2025-09-22 12:08:05 - app - INFO - cleanup_temp_directories:234 - ✅ All temporary directories cleaned up successfully.
+2025-09-22 12:08:05 - app - INFO - main:330 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-22 12:08:05 - app - INFO - main:394 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-22 15:06:35 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-22 15:06:35 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-22 15:06:35 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-22 15:06:35 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-22 15:06:55 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-22 15:06:55 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-22 15:06:55 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_32828\source...
+2025-09-22 15:06:57 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 15:06:57 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_init_32828\docs...
+2025-09-22 15:06:59 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 15:07:05 - app - INFO - main:308 - Initialization poora hua.
+2025-09-22 15:07:05 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-22 15:07:05 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_32828
+2025-09-22 15:07:06 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_32828
+2025-09-22 15:07:06 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-22 15:07:08 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-22 15:07:08 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-22 15:07:08 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-22 15:07:08 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-22 15:07:08 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_32828\source_repo...
+2025-09-22 15:07:10 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 15:07:10 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_run_32828\docs_repo...
+2025-09-22 15:07:11 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 15:07:11 - app - INFO - initial_clone_and_read:77 -   [STATE] Documentation repo is empty. Triggering INITIAL RUN workflow.
+2025-09-22 15:07:12 - app - INFO - initial_clone_and_read:90 - Found 11 code files for initial documentation.
+2025-09-22 15:07:12 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-22 15:07:12 - app - INFO - decide_workflow:19 -   [DECISION] -> Path: Initial Documentation
+2025-09-22 15:07:12 - app - INFO - document_generator:14 - --- 🧠 Starting Documentation Generator Node (File-by-File) ---
+2025-09-22 15:07:12 - app - INFO - document_generator:24 - Processing file for full documentation: another_file.py
+2025-09-22 15:07:12 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 15:07:34 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 15:07:34 - app - INFO - document_generator:46 -   > Generated full documentation for: another_file.py
+2025-09-22 15:07:34 - app - INFO - document_generator:24 - Processing file for full documentation: app.py
+2025-09-22 15:07:34 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 15:07:59 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 15:07:59 - app - INFO - document_generator:46 -   > Generated full documentation for: app.py
+2025-09-22 15:07:59 - app - INFO - document_generator:24 - Processing file for full documentation: change.py
+2025-09-22 15:07:59 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 15:08:08 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 15:08:08 - app - INFO - document_generator:46 -   > Generated full documentation for: change.py
+2025-09-22 15:08:08 - app - INFO - document_generator:24 - Processing file for full documentation: New Text Document.py
+2025-09-22 15:08:08 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 15:08:25 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 15:08:25 - app - INFO - document_generator:46 -   > Generated full documentation for: New Text Document.py
+2025-09-22 15:08:25 - app - INFO - document_generator:24 - Processing file for full documentation: next_file.py
+2025-09-22 15:08:25 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 15:08:35 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 15:08:35 - app - INFO - document_generator:46 -   > Generated full documentation for: next_file.py
+2025-09-22 15:08:35 - app - INFO - document_generator:24 - Processing file for full documentation: code_monitor\analyzer.py
+2025-09-22 15:08:35 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 15:08:57 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 15:08:57 - app - INFO - document_generator:46 -   > Generated full documentation for: code_monitor\analyzer.py
+2025-09-22 15:08:57 - app - INFO - document_generator:24 - Processing file for full documentation: code_monitor\config.py
+2025-09-22 15:08:57 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 15:09:16 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 15:09:16 - app - INFO - document_generator:46 -   > Generated full documentation for: code_monitor\config.py
+2025-09-22 15:09:16 - app - INFO - document_generator:24 - Processing file for full documentation: code_monitor\main.py
+2025-09-22 15:09:16 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 15:09:31 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 15:09:31 - app - INFO - document_generator:46 -   > Generated full documentation for: code_monitor\main.py
+2025-09-22 15:09:31 - app - INFO - document_generator:24 - Processing file for full documentation: code_monitor\test.py
+2025-09-22 15:09:31 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 15:09:45 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 15:09:45 - app - INFO - document_generator:46 -   > Generated full documentation for: code_monitor\test.py
+2025-09-22 15:09:45 - app - INFO - document_generator:24 - Processing file for full documentation: code_monitor\utils.py
+2025-09-22 15:09:45 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 15:10:00 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 15:10:00 - app - INFO - document_generator:46 -   > Generated full documentation for: code_monitor\utils.py
+2025-09-22 15:10:00 - app - INFO - document_generator:24 - Processing file for full documentation: code_monitor\__main__.py
+2025-09-22 15:10:00 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 15:10:14 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 15:10:14 - app - INFO - document_generator:46 -   > Generated full documentation for: code_monitor\__main__.py
+2025-09-22 15:10:14 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-22 15:10:18 - app - INFO - doc_updater:150 -   [MODE] Running in Initial Run mode (Full File Write).
+2025-09-22 15:10:18 - app - INFO - write_full_documentation:36 -   [SUCCESS] Wrote MD file to: temp_run_32828\docs_repo\markdown\another_file.md
+2025-09-22 15:10:19 - app - INFO - write_word_document:47 -   [SUCCESS] Wrote DOCX file to: temp_run_32828\docs_repo\another_file.docx
+2025-09-22 15:10:19 - app - INFO - write_full_documentation:36 -   [SUCCESS] Wrote MD file to: temp_run_32828\docs_repo\markdown\app.md
+2025-09-22 15:10:20 - app - INFO - write_word_document:47 -   [SUCCESS] Wrote DOCX file to: temp_run_32828\docs_repo\app.docx
+2025-09-22 15:10:20 - app - INFO - write_full_documentation:36 -   [SUCCESS] Wrote MD file to: temp_run_32828\docs_repo\markdown\change.md
+2025-09-22 15:10:21 - app - INFO - write_word_document:47 -   [SUCCESS] Wrote DOCX file to: temp_run_32828\docs_repo\change.docx
+2025-09-22 15:10:21 - app - INFO - write_full_documentation:36 -   [SUCCESS] Wrote MD file to: temp_run_32828\docs_repo\markdown\New Text Document.md
+2025-09-22 15:10:21 - app - INFO - write_word_document:47 -   [SUCCESS] Wrote DOCX file to: temp_run_32828\docs_repo\New Text Document.docx
+2025-09-22 15:10:21 - app - INFO - write_full_documentation:36 -   [SUCCESS] Wrote MD file to: temp_run_32828\docs_repo\markdown\next_file.md
+2025-09-22 15:10:22 - app - INFO - write_word_document:47 -   [SUCCESS] Wrote DOCX file to: temp_run_32828\docs_repo\next_file.docx
+2025-09-22 15:10:22 - app - INFO - write_full_documentation:36 -   [SUCCESS] Wrote MD file to: temp_run_32828\docs_repo\markdown\code_monitor\analyzer.md
+2025-09-22 15:10:22 - app - INFO - write_word_document:47 -   [SUCCESS] Wrote DOCX file to: temp_run_32828\docs_repo\code_monitor\analyzer.docx
+2025-09-22 15:10:22 - app - INFO - write_full_documentation:36 -   [SUCCESS] Wrote MD file to: temp_run_32828\docs_repo\markdown\code_monitor\config.md
+2025-09-22 15:10:22 - app - INFO - write_word_document:47 -   [SUCCESS] Wrote DOCX file to: temp_run_32828\docs_repo\code_monitor\config.docx
+2025-09-22 15:10:22 - app - INFO - write_full_documentation:36 -   [SUCCESS] Wrote MD file to: temp_run_32828\docs_repo\markdown\code_monitor\main.md
+2025-09-22 15:10:23 - app - INFO - write_word_document:47 -   [SUCCESS] Wrote DOCX file to: temp_run_32828\docs_repo\code_monitor\main.docx
+2025-09-22 15:10:23 - app - INFO - write_full_documentation:36 -   [SUCCESS] Wrote MD file to: temp_run_32828\docs_repo\markdown\code_monitor\test.md
+2025-09-22 15:10:23 - app - INFO - write_word_document:47 -   [SUCCESS] Wrote DOCX file to: temp_run_32828\docs_repo\code_monitor\test.docx
+2025-09-22 15:10:23 - app - INFO - write_full_documentation:36 -   [SUCCESS] Wrote MD file to: temp_run_32828\docs_repo\markdown\code_monitor\utils.md
+2025-09-22 15:10:23 - app - INFO - write_word_document:47 -   [SUCCESS] Wrote DOCX file to: temp_run_32828\docs_repo\code_monitor\utils.docx
+2025-09-22 15:10:23 - app - INFO - write_full_documentation:36 -   [SUCCESS] Wrote MD file to: temp_run_32828\docs_repo\markdown\code_monitor\__main__.md
+2025-09-22 15:10:24 - app - INFO - write_word_document:47 -   [SUCCESS] Wrote DOCX file to: temp_run_32828\docs_repo\code_monitor\__main__.docx
+2025-09-22 15:10:24 - app - INFO - doc_updater:160 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-22 15:10:24 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_32828\docs_repo...
+2025-09-22 15:10:33 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-22 15:10:33 - app - INFO - doc_updater:164 -   [SUCCESS] Pushed changes with message: 'docs: Initial documentation generation'
+2025-09-22 15:10:33 - app - INFO - doc_updater:169 - --- Documentation Update Node Finished ---
+2025-09-22 15:10:33 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-22 15:10:33 - app - INFO - cleanup_temp_directories:214 - --- 🧹 Cleaning up temporary source directory ---
+2025-09-22 15:10:33 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_run_32828\source_repo
+2025-09-22 15:10:35 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_run_32828\source_repo
+2025-09-22 15:10:35 - app - INFO - cleanup_temp_directories:221 - --- 🧹 Cleaning up temporary docs directory ---
+2025-09-22 15:10:35 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_run_32828\docs_repo
+2025-09-22 15:10:37 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_run_32828\docs_repo
+2025-09-22 15:10:37 - app - INFO - cleanup_temp_directories:231 - Removed empty parent directory: temp_run_32828
+2025-09-22 15:10:37 - app - INFO - cleanup_temp_directories:236 - ✅ All temporary directories cleaned up successfully.
+2025-09-22 15:10:37 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-22 15:10:37 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-22 15:28:45 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-22 15:28:45 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-22 15:28:45 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-22 15:28:45 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-22 15:28:57 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-22 15:28:57 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-22 15:28:57 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_32924\source...
+2025-09-22 15:28:59 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 15:28:59 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_init_32924\docs...
+2025-09-22 15:29:01 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 15:29:07 - app - INFO - main:308 - Initialization poora hua.
+2025-09-22 15:29:07 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-22 15:29:07 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_32924
+2025-09-22 15:29:09 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_32924
+2025-09-22 15:29:09 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-22 15:29:10 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-22 15:29:10 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-22 15:29:10 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-22 15:29:10 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-22 15:29:10 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_32924\source_repo...
+2025-09-22 15:29:13 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 15:29:13 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_run_32924\docs_repo...
+2025-09-22 15:29:15 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 15:29:15 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_32924\docs_repo\code_monitor\analyzer.docx
+2025-09-22 15:29:17 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_32924\docs_repo\code_monitor\analyzer.docx to Markdown.
+2025-09-22 15:29:17 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_32924\docs_repo\code_monitor\config.docx
+2025-09-22 15:29:18 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_32924\docs_repo\code_monitor\config.docx to Markdown.
+2025-09-22 15:29:18 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_32924\docs_repo\code_monitor\main.docx
+2025-09-22 15:29:18 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_32924\docs_repo\code_monitor\main.docx to Markdown.
+2025-09-22 15:29:18 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_32924\docs_repo\code_monitor\test.docx
+2025-09-22 15:29:19 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_32924\docs_repo\code_monitor\test.docx to Markdown.
+2025-09-22 15:29:19 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_32924\docs_repo\code_monitor\utils.docx
+2025-09-22 15:29:19 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_32924\docs_repo\code_monitor\utils.docx to Markdown.
+2025-09-22 15:29:19 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_32924\docs_repo\code_monitor\__main__.docx
+2025-09-22 15:29:19 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_32924\docs_repo\code_monitor\__main__.docx to Markdown.
+2025-09-22 15:29:19 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-22 15:29:19 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-22 15:29:19 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-22 15:29:19 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-22 15:29:19 - app - INFO - git_monitor:54 -   [DIFF] Comparing commits from 46b1c527e7e907806e5b31da999fef993f044df8 to 93561377349d71209dbabea8c7de0786bc5b3de0
+2025-09-22 15:29:19 - app - INFO - get_git_diff:50 - Getting git diff between 46b1c527e7e907806e5b31da999fef993f044df8 and 93561377349d71209dbabea8c7de0786bc5b3de0 in temp_run_32924\source_repo...
+2025-09-22 15:29:20 - app - INFO - get_git_diff:57 - Successfully retrieved git diff.
+2025-09-22 15:29:20 - app - INFO - diff_parser:68 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-22 15:29:20 - app - INFO - diff_parser:117 -   [DIFF] Found 17 changed lines in: code_monitor/analyzer.py
+2025-09-22 15:29:20 - app - INFO - diff_parser:155 -   [MATCH] Detected change in ClassInfo: code_monitor/analyzer.py::RepoAnalyzer (ADDED)
+2025-09-22 15:29:20 - app - INFO - snippet_generator:25 - --- ✨ Starting Snippet Generator Node ---
+2025-09-22 15:29:20 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 15:29:46 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 15:29:46 - app - INFO - snippet_generator:52 -   > Generated snippet for changed block: code_monitor/analyzer.py::RepoAnalyzer
+2025-09-22 15:29:46 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-22 15:29:50 - app - INFO - handle_added_element:86 -   [MODE] ADDED mode: New entry for code_monitor/analyzer.py::RepoAnalyzer.
+2025-09-22 15:29:50 - app - INFO - append_new_block:107 -   [APPEND] Naya block add kiya jaa raha hai: code_monitor/analyzer.py::RepoAnalyzer to temp_run_32924\docs_repo\markdown\code_monitor\analyzer.md
+2025-09-22 15:29:50 - app - INFO - append_new_block:113 -   [SUCCESS] Block safaltapoorvak append kiya gaya.
+2025-09-22 15:29:50 - app - INFO - _update_mappings:66 -   [BLUEPRINT] Updated blueprint for code_monitor/analyzer.py::RepoAnalyzer.
+2025-09-22 15:29:51 - app - INFO - doc_updater:145 - --- 🔄 Regenerating DOCX files from updated Markdown ---
+2025-09-22 15:29:51 - app - INFO - _regenerate_docx:29 -   [DOCX] Regenerating DOCX for analyzer.md...
+2025-09-22 15:29:51 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-22 15:29:51 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_32924\docs_repo\code_monitor\analyzer.docx
+2025-09-22 15:29:51 - app - INFO - doc_updater:160 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-22 15:29:51 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_32924\docs_repo...
+2025-09-22 15:30:01 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-22 15:30:01 - app - INFO - doc_updater:164 -   [SUCCESS] Pushed changes with message: 'docs: Automated update for commit 9356137'
+2025-09-22 15:30:01 - app - INFO - doc_updater:169 - --- Documentation Update Node Finished ---
+2025-09-22 15:30:01 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-22 15:30:01 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-22 15:30:01 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-22 16:29:23 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-22 16:29:23 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-22 16:29:23 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-22 16:29:23 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-22 16:29:35 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-22 16:29:35 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-22 16:29:35 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_18768\source...
+2025-09-22 16:29:37 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 16:29:37 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_init_18768\docs...
+2025-09-22 16:29:39 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 16:29:46 - app - INFO - main:308 - Initialization poora hua.
+2025-09-22 16:29:46 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-22 16:29:46 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_18768
+2025-09-22 16:29:47 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_18768
+2025-09-22 16:29:47 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-22 16:29:49 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-22 16:29:49 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-22 16:29:49 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-22 16:29:49 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-22 16:29:49 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_18768\source_repo...
+2025-09-22 16:29:51 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 16:29:51 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_run_18768\docs_repo...
+2025-09-22 16:29:53 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 16:29:53 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-22 16:29:53 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-22 16:29:53 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-22 16:29:53 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-22 16:29:54 - app - INFO - git_monitor:54 -   [DIFF] Comparing commits from 93561377349d71209dbabea8c7de0786bc5b3de0 to ed232bf2b0be56c54493b772c9fd2e08110f4b0f
+2025-09-22 16:29:54 - app - INFO - get_git_diff:50 - Getting git diff between 93561377349d71209dbabea8c7de0786bc5b3de0 and ed232bf2b0be56c54493b772c9fd2e08110f4b0f in temp_run_18768\source_repo...
+2025-09-22 16:29:54 - app - INFO - get_git_diff:57 - Successfully retrieved git diff.
+2025-09-22 16:29:54 - app - INFO - diff_parser:68 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-22 16:29:54 - app - INFO - diff_parser:117 -   [DIFF] Found 13 changed lines in: code_monitor/analyzer.py
+2025-09-22 16:29:54 - app - INFO - diff_parser:155 -   [MATCH] Detected change in ClassInfo: code_monitor/analyzer.py::RepoAnalyzer (ADDED)
+2025-09-22 16:29:54 - app - INFO - snippet_generator:25 - --- ✨ Starting Snippet Generator Node ---
+2025-09-22 16:29:54 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 16:30:21 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 16:30:21 - app - INFO - snippet_generator:52 -   > Generated snippet for changed block: code_monitor/analyzer.py::RepoAnalyzer
+2025-09-22 16:30:21 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-22 16:30:25 - app - INFO - handle_added_element:86 -   [MODE] ADDED mode: New entry for code_monitor/analyzer.py::RepoAnalyzer.
+2025-09-22 16:30:25 - app - INFO - append_new_block:107 -   [APPEND] Naya block add kiya jaa raha hai: code_monitor/analyzer.py::RepoAnalyzer to temp_run_18768\docs_repo\markdown\code_monitor\analyzer.md
+2025-09-22 16:30:25 - app - INFO - append_new_block:113 -   [SUCCESS] Block safaltapoorvak append kiya gaya.
+2025-09-22 16:30:25 - app - INFO - _update_mappings:66 -   [BLUEPRINT] Updated blueprint for code_monitor/analyzer.py::RepoAnalyzer.
+2025-09-22 16:30:25 - app - INFO - doc_updater:145 - --- 🔄 Regenerating DOCX files from updated Markdown ---
+2025-09-22 16:30:25 - app - INFO - _regenerate_docx:29 -   [DOCX] Regenerating DOCX for analyzer.md...
+2025-09-22 16:30:25 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-22 16:30:27 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_18768\docs_repo\code_monitor\analyzer.docx
+2025-09-22 16:30:27 - app - INFO - doc_updater:160 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-22 16:30:27 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_18768\docs_repo...
+2025-09-22 16:30:37 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-22 16:30:37 - app - INFO - doc_updater:164 -   [SUCCESS] Pushed changes with message: 'docs: Automated update for commit ed232bf'
+2025-09-22 16:30:37 - app - INFO - doc_updater:169 - --- Documentation Update Node Finished ---
+2025-09-22 16:30:37 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-22 16:30:37 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-22 16:30:37 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-22 16:33:52 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-22 16:33:52 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-22 16:33:52 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-22 16:33:52 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-22 16:34:02 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-22 16:34:02 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-22 16:34:02 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_19924\source...
+2025-09-22 16:34:04 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 16:34:04 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_init_19924\docs...
+2025-09-22 16:34:06 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 16:34:11 - app - INFO - main:308 - Initialization poora hua.
+2025-09-22 16:34:11 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-22 16:34:11 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_19924
+2025-09-22 16:34:13 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_19924
+2025-09-22 16:34:13 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-22 16:34:14 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-22 16:34:14 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-22 16:34:14 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-22 16:34:14 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-22 16:34:14 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_19924\source_repo...
+2025-09-22 16:34:16 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 16:34:16 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_run_19924\docs_repo...
+2025-09-22 16:34:18 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 16:34:18 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-22 16:34:18 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-22 16:34:18 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-22 16:34:18 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-22 16:34:19 - app - INFO - git_monitor:54 -   [DIFF] Comparing commits from ed232bf2b0be56c54493b772c9fd2e08110f4b0f to f43c41eaef63d08f77d3525696e9a57e5408addc
+2025-09-22 16:34:19 - app - INFO - get_git_diff:50 - Getting git diff between ed232bf2b0be56c54493b772c9fd2e08110f4b0f and f43c41eaef63d08f77d3525696e9a57e5408addc in temp_run_19924\source_repo...
+2025-09-22 16:34:19 - app - INFO - get_git_diff:57 - Successfully retrieved git diff.
+2025-09-22 16:34:19 - app - INFO - diff_parser:68 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-22 16:34:19 - app - INFO - snippet_generator:25 - --- ✨ Starting Snippet Generator Node ---
+2025-09-22 16:34:19 - app - WARNING - snippet_generator:29 - No changed blocks to document. Skipping.
+2025-09-22 16:34:19 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-22 16:34:19 - app - WARNING - doc_updater:123 - Docs repo path or snippets are missing. Skipping.
+2025-09-22 16:34:19 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-22 16:34:19 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-22 16:34:19 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-22 16:35:57 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-22 16:35:57 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-22 16:35:57 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-22 16:35:57 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-22 16:36:07 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-22 16:36:07 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-22 16:36:07 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_5888\source...
+2025-09-22 16:36:09 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 16:36:09 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_init_5888\docs...
+2025-09-22 16:36:11 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 16:36:19 - app - INFO - main:308 - Initialization poora hua.
+2025-09-22 16:36:19 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-22 16:36:19 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_5888
+2025-09-22 16:36:20 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_5888
+2025-09-22 16:36:20 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-22 16:36:23 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-22 16:36:23 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-22 16:36:23 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-22 16:36:23 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-22 16:36:23 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_5888\source_repo...
+2025-09-22 16:36:25 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 16:36:25 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_run_5888\docs_repo...
+2025-09-22 16:36:27 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 16:36:27 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-22 16:36:27 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-22 16:36:27 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-22 16:36:27 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-22 16:36:27 - app - INFO - git_monitor:54 -   [DIFF] Comparing commits from f43c41eaef63d08f77d3525696e9a57e5408addc to 42ba95c3c46932c3fd9aa7436f8efe4e7f10b21c
+2025-09-22 16:36:27 - app - INFO - get_git_diff:50 - Getting git diff between f43c41eaef63d08f77d3525696e9a57e5408addc and 42ba95c3c46932c3fd9aa7436f8efe4e7f10b21c in temp_run_5888\source_repo...
+2025-09-22 16:36:27 - app - INFO - get_git_diff:57 - Successfully retrieved git diff.
+2025-09-22 16:36:27 - app - INFO - diff_parser:68 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-22 16:36:27 - app - INFO - diff_parser:117 -   [DIFF] Found 17 changed lines in: code_monitor/config.py
+2025-09-22 16:36:28 - app - INFO - diff_parser:155 -   [MATCH] Detected change in ClassInfo: code_monitor/config.py::MonitorConfig (ADDED)
+2025-09-22 16:36:28 - app - INFO - snippet_generator:25 - --- ✨ Starting Snippet Generator Node ---
+2025-09-22 16:36:28 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 16:36:47 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 16:36:47 - app - INFO - snippet_generator:52 -   > Generated snippet for changed block: code_monitor/config.py::MonitorConfig
+2025-09-22 16:36:47 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-22 16:36:51 - app - INFO - handle_added_element:86 -   [MODE] ADDED mode: New entry for code_monitor/config.py::MonitorConfig.
+2025-09-22 16:36:51 - app - INFO - append_new_block:107 -   [APPEND] Naya block add kiya jaa raha hai: code_monitor/config.py::MonitorConfig to temp_run_5888\docs_repo\markdown\code_monitor\config.md
+2025-09-22 16:36:51 - app - INFO - append_new_block:113 -   [SUCCESS] Block safaltapoorvak append kiya gaya.
+2025-09-22 16:36:52 - app - INFO - _update_mappings:66 -   [BLUEPRINT] Updated blueprint for code_monitor/config.py::MonitorConfig.
+2025-09-22 16:36:52 - app - INFO - doc_updater:145 - --- 🔄 Regenerating DOCX files from updated Markdown ---
+2025-09-22 16:36:52 - app - INFO - _regenerate_docx:29 -   [DOCX] Regenerating DOCX for config.md...
+2025-09-22 16:36:52 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-22 16:36:54 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_5888\docs_repo\code_monitor\config.docx
+2025-09-22 16:36:54 - app - INFO - doc_updater:160 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-22 16:36:54 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_5888\docs_repo...
+2025-09-22 16:37:06 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-22 16:37:06 - app - INFO - doc_updater:164 -   [SUCCESS] Pushed changes with message: 'docs: Automated update for commit 42ba95c'
+2025-09-22 16:37:06 - app - INFO - doc_updater:169 - --- Documentation Update Node Finished ---
+2025-09-22 16:37:06 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-22 16:37:06 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-22 16:37:06 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-22 16:46:38 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-22 16:46:38 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-22 16:46:38 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-22 16:46:38 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-22 16:46:49 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-22 16:46:49 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-22 16:46:49 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_35752\source...
+2025-09-22 16:46:52 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 16:46:52 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_init_35752\docs...
+2025-09-22 16:46:55 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 16:47:02 - app - INFO - main:308 - Initialization poora hua.
+2025-09-22 16:47:02 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-22 16:47:02 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_35752
+2025-09-22 16:47:04 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_35752
+2025-09-22 16:47:04 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-22 16:47:05 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-22 16:47:05 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-22 16:47:05 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-22 16:47:05 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-22 16:47:05 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_35752\source_repo...
+2025-09-22 16:47:08 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 16:47:08 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_run_35752\docs_repo...
+2025-09-22 16:47:10 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 16:47:10 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-22 16:47:10 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-22 16:47:10 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-22 16:47:10 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-22 16:47:10 - app - INFO - git_monitor:54 -   [DIFF] Comparing commits from 42ba95c3c46932c3fd9aa7436f8efe4e7f10b21c to d08f4fafcbed2eb5ed5f8af90627fbcfe711c648
+2025-09-22 16:47:10 - app - INFO - get_git_diff:50 - Getting git diff between 42ba95c3c46932c3fd9aa7436f8efe4e7f10b21c and d08f4fafcbed2eb5ed5f8af90627fbcfe711c648 in temp_run_35752\source_repo...
+2025-09-22 16:47:11 - app - INFO - get_git_diff:57 - Successfully retrieved git diff.
+2025-09-22 16:47:11 - app - INFO - diff_parser:68 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-22 16:47:11 - app - INFO - diff_parser:117 -   [DIFF] Found 19 changed lines in: code_monitor/config.py
+2025-09-22 16:47:11 - app - INFO - diff_parser:155 -   [MATCH] Detected change in FunctionInfo: code_monitor/config.py::sub_num (ADDED)
+2025-09-22 16:47:11 - app - INFO - snippet_generator:25 - --- ✨ Starting Snippet Generator Node ---
+2025-09-22 16:47:11 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 16:47:32 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 16:47:32 - app - INFO - snippet_generator:52 -   > Generated snippet for changed block: code_monitor/config.py::sub_num
+2025-09-22 16:47:32 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-22 16:47:38 - app - INFO - handle_added_element:86 -   [MODE] ADDED mode: New entry for code_monitor/config.py::sub_num.
+2025-09-22 16:47:38 - app - INFO - append_new_block:107 -   [APPEND] Naya block add kiya jaa raha hai: code_monitor/config.py::sub_num to temp_run_35752\docs_repo\markdown\code_monitor\config.md
+2025-09-22 16:47:38 - app - INFO - append_new_block:113 -   [SUCCESS] Block safaltapoorvak append kiya gaya.
+2025-09-22 16:47:38 - app - INFO - _update_mappings:66 -   [BLUEPRINT] Updated blueprint for code_monitor/config.py::sub_num.
+2025-09-22 16:47:38 - app - INFO - doc_updater:145 - --- 🔄 Regenerating DOCX files from updated Markdown ---
+2025-09-22 16:47:38 - app - INFO - _regenerate_docx:29 -   [DOCX] Regenerating DOCX for config.md...
+2025-09-22 16:47:38 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-22 16:47:40 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_35752\docs_repo\code_monitor\config.docx
+2025-09-22 16:47:40 - app - INFO - doc_updater:160 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-22 16:47:40 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_35752\docs_repo...
+2025-09-22 16:47:50 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-22 16:47:50 - app - INFO - doc_updater:164 -   [SUCCESS] Pushed changes with message: 'docs: Automated update for commit d08f4fa'
+2025-09-22 16:47:50 - app - INFO - doc_updater:169 - --- Documentation Update Node Finished ---
+2025-09-22 16:47:50 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-22 16:47:50 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-22 16:47:50 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-22 17:01:28 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-22 17:01:28 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-22 17:01:28 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-22 17:01:28 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-22 17:01:41 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-22 17:01:41 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-22 17:01:41 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_30924\source...
+2025-09-22 17:01:43 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 17:01:43 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_init_30924\docs...
+2025-09-22 17:01:45 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 17:01:52 - app - INFO - main:308 - Initialization poora hua.
+2025-09-22 17:01:52 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-22 17:01:52 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_30924
+2025-09-22 17:01:53 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_30924
+2025-09-22 17:01:53 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-22 17:01:55 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-22 17:01:55 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-22 17:01:55 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-22 17:01:55 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-22 17:01:55 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_30924\source_repo...
+2025-09-22 17:01:58 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 17:01:58 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_run_30924\docs_repo...
+2025-09-22 17:02:00 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 17:02:00 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-22 17:02:00 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-22 17:02:00 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-22 17:02:00 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-22 17:02:00 - app - INFO - git_monitor:46 -   [INFO] No new commits found. Nothing to update.
+2025-09-22 17:02:00 - app - INFO - diff_parser:68 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-22 17:02:00 - app - INFO - diff_parser:74 -   [INFO] No diff content to parse. Skipping.
+2025-09-22 17:02:00 - app - INFO - snippet_generator:25 - --- ✨ Starting Snippet Generator Node ---
+2025-09-22 17:02:00 - app - WARNING - snippet_generator:29 - No changed blocks to document. Skipping.
+2025-09-22 17:02:00 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-22 17:02:00 - app - WARNING - doc_updater:123 - Docs repo path or snippets are missing. Skipping.
+2025-09-22 17:02:00 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-22 17:02:00 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-22 17:02:00 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-22 17:02:55 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-22 17:02:55 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-22 17:02:55 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-22 17:02:55 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-22 17:03:04 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-22 17:03:04 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-22 17:03:04 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_init_28392\source...
+2025-09-22 17:03:07 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 17:03:07 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_init_28392\docs...
+2025-09-22 17:03:10 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 17:03:14 - app - INFO - main:308 - Initialization poora hua.
+2025-09-22 17:03:14 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-22 17:03:14 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_28392
+2025-09-22 17:03:16 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_28392
+2025-09-22 17:03:16 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-22 17:03:17 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-22 17:03:17 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-22 17:03:17 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-22 17:03:18 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-22 17:03:18 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/temp_useless.git to temp_run_28392\source_repo...
+2025-09-22 17:03:20 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/temp_useless.git.
+2025-09-22 17:03:20 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/Documentation_test_repo2.git to temp_run_28392\docs_repo...
+2025-09-22 17:03:22 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/Documentation_test_repo2.git.
+2025-09-22 17:03:22 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-22 17:03:22 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-22 17:03:22 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-22 17:03:22 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-22 17:03:22 - app - INFO - git_monitor:54 -   [DIFF] Comparing commits from d08f4fafcbed2eb5ed5f8af90627fbcfe711c648 to 1a169db0400747ca60eb75f65f768cc37c0f63f1
+2025-09-22 17:03:22 - app - INFO - get_git_diff:50 - Getting git diff between d08f4fafcbed2eb5ed5f8af90627fbcfe711c648 and 1a169db0400747ca60eb75f65f768cc37c0f63f1 in temp_run_28392\source_repo...
+2025-09-22 17:03:22 - app - INFO - get_git_diff:57 - Successfully retrieved git diff.
+2025-09-22 17:03:22 - app - INFO - diff_parser:68 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-22 17:03:23 - app - INFO - diff_parser:117 -   [DIFF] Found 1 changed lines in: code_monitor/config.py
+2025-09-22 17:03:23 - app - INFO - diff_parser:155 -   [MATCH] Detected change in FunctionInfo: code_monitor/config.py::sub_num (ADDED)
+2025-09-22 17:03:23 - app - INFO - snippet_generator:25 - --- ✨ Starting Snippet Generator Node ---
+2025-09-22 17:03:23 - app - INFO - get_llm_response:58 - Sending prompt to Gemini model...
+2025-09-22 17:03:38 - app - INFO - get_llm_response:60 - Successfully received response from Gemini.
+2025-09-22 17:03:38 - app - INFO - snippet_generator:46 -   > Generated snippet for changed block: code_monitor/config.py::sub_num
+2025-09-22 17:03:38 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-22 17:03:42 - app - INFO - handle_added_element:86 -   [MODE] ADDED mode: New entry for code_monitor/config.py::sub_num.
+2025-09-22 17:03:42 - app - INFO - append_new_block:107 -   [APPEND] Naya block add kiya jaa raha hai: code_monitor/config.py::sub_num to temp_run_28392\docs_repo\markdown\code_monitor\config.md
+2025-09-22 17:03:42 - app - INFO - append_new_block:113 -   [SUCCESS] Block safaltapoorvak append kiya gaya.
+2025-09-22 17:03:42 - app - INFO - _update_mappings:66 -   [BLUEPRINT] Updated blueprint for code_monitor/config.py::sub_num.
+2025-09-22 17:03:42 - app - INFO - doc_updater:145 - --- 🔄 Regenerating DOCX files from updated Markdown ---
+2025-09-22 17:03:42 - app - INFO - _regenerate_docx:29 -   [DOCX] Regenerating DOCX for config.md...
+2025-09-22 17:03:42 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-22 17:03:44 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_28392\docs_repo\code_monitor\config.docx
+2025-09-22 17:03:44 - app - INFO - doc_updater:160 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-22 17:03:44 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_28392\docs_repo...
+2025-09-22 17:03:57 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-22 17:03:57 - app - INFO - doc_updater:164 -   [SUCCESS] Pushed changes with message: 'docs: Automated update for commit 1a169db'
+2025-09-22 17:03:57 - app - INFO - doc_updater:169 - --- Documentation Update Node Finished ---
+2025-09-22 17:03:57 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-22 17:03:57 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-22 17:03:57 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-23 12:32:17 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-23 12:32:17 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-23 12:32:17 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-23 12:32:17 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-23 12:32:54 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-23 12:32:54 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-23 12:32:54 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_init_24148\source...
+2025-09-23 12:32:56 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 12:32:56 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/docs-repo.git to temp_init_24148\docs...
+2025-09-23 12:32:58 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/docs-repo.git.
+2025-09-23 12:33:11 - app - INFO - main:308 - Initialization poora hua.
+2025-09-23 12:33:11 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-23 12:33:11 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_24148
+2025-09-23 12:33:14 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_24148
+2025-09-23 12:33:14 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-23 12:33:17 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-23 12:33:17 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-23 12:33:17 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-23 12:33:17 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-23 12:33:17 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_run_24148\source_repo...
+2025-09-23 12:33:20 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 12:33:20 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/docs-repo.git to temp_run_24148\docs_repo...
+2025-09-23 12:33:22 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/docs-repo.git.
+2025-09-23 12:33:22 - app - INFO - initial_clone_and_read:77 -   [STATE] Documentation repo is empty. Triggering INITIAL RUN workflow.
+2025-09-23 12:33:22 - app - INFO - initial_clone_and_read:90 - Found 8 code files for initial documentation.
+2025-09-23 12:33:22 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-23 12:33:22 - app - INFO - decide_workflow:19 -   [DECISION] -> Path: Initial Documentation
+2025-09-23 12:33:22 - app - INFO - document_generator:14 - --- 🧠 Starting Documentation Generator Node (File-by-File) ---
+2025-09-23 12:33:22 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_one.py
+2025-09-23 12:33:22 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 12:33:34 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 12:33:34 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_one.py
+2025-09-23 12:33:34 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_three.py
+2025-09-23 12:33:34 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 12:33:49 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 12:33:49 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_three.py
+2025-09-23 12:33:49 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_two.py
+2025-09-23 12:33:49 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 12:34:02 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 12:34:02 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_two.py
+2025-09-23 12:34:02 - app - INFO - document_generator:24 - Processing file for full documentation: code_monitor\analyzer.py
+2025-09-23 12:34:02 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 12:34:15 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 12:34:15 - app - INFO - document_generator:46 -   > Generated full documentation for: code_monitor\analyzer.py
+2025-09-23 12:34:15 - app - INFO - document_generator:24 - Processing file for full documentation: code_monitor\config.py
+2025-09-23 12:34:15 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 12:34:32 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 12:34:32 - app - INFO - document_generator:46 -   > Generated full documentation for: code_monitor\config.py
+2025-09-23 12:34:32 - app - INFO - document_generator:24 - Processing file for full documentation: code_monitor\main.py
+2025-09-23 12:34:32 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 12:34:53 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 12:34:53 - app - INFO - document_generator:46 -   > Generated full documentation for: code_monitor\main.py
+2025-09-23 12:34:53 - app - INFO - document_generator:24 - Processing file for full documentation: code_monitor\test.py
+2025-09-23 12:34:53 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 12:35:08 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 12:35:08 - app - INFO - document_generator:46 -   > Generated full documentation for: code_monitor\test.py
+2025-09-23 12:35:08 - app - INFO - document_generator:24 - Processing file for full documentation: code_monitor\utils.py
+2025-09-23 12:35:08 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 12:35:30 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 12:35:30 - app - INFO - document_generator:46 -   > Generated full documentation for: code_monitor\utils.py
+2025-09-23 12:35:30 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-23 12:35:35 - app - INFO - doc_updater:150 -   [MODE] Running in Initial Run mode (Full File Write).
+2025-09-23 12:35:35 - app - INFO - write_full_documentation:47 -   [SUCCESS] Wrote MD file to: temp_run_24148\docs_repo\markdown\random_module_one.md
+2025-09-23 12:35:35 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-23 12:35:37 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_24148\docs_repo\random_module_one.docx
+2025-09-23 12:35:37 - app - INFO - write_full_documentation:47 -   [SUCCESS] Wrote MD file to: temp_run_24148\docs_repo\markdown\random_module_three.md
+2025-09-23 12:35:37 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-23 12:35:38 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_24148\docs_repo\random_module_three.docx
+2025-09-23 12:35:38 - app - INFO - write_full_documentation:47 -   [SUCCESS] Wrote MD file to: temp_run_24148\docs_repo\markdown\random_module_two.md
+2025-09-23 12:35:38 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-23 12:35:38 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_24148\docs_repo\random_module_two.docx
+2025-09-23 12:35:38 - app - INFO - write_full_documentation:47 -   [SUCCESS] Wrote MD file to: temp_run_24148\docs_repo\markdown\code_monitor\analyzer.md
+2025-09-23 12:35:38 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-23 12:35:39 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_24148\docs_repo\code_monitor\analyzer.docx
+2025-09-23 12:35:39 - app - INFO - write_full_documentation:47 -   [SUCCESS] Wrote MD file to: temp_run_24148\docs_repo\markdown\code_monitor\config.md
+2025-09-23 12:35:39 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-23 12:35:39 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_24148\docs_repo\code_monitor\config.docx
+2025-09-23 12:35:39 - app - INFO - write_full_documentation:47 -   [SUCCESS] Wrote MD file to: temp_run_24148\docs_repo\markdown\code_monitor\main.md
+2025-09-23 12:35:39 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-23 12:35:40 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_24148\docs_repo\code_monitor\main.docx
+2025-09-23 12:35:40 - app - INFO - write_full_documentation:47 -   [SUCCESS] Wrote MD file to: temp_run_24148\docs_repo\markdown\code_monitor\test.md
+2025-09-23 12:35:40 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-23 12:35:41 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_24148\docs_repo\code_monitor\test.docx
+2025-09-23 12:35:41 - app - INFO - write_full_documentation:47 -   [SUCCESS] Wrote MD file to: temp_run_24148\docs_repo\markdown\code_monitor\utils.md
+2025-09-23 12:35:41 - app - INFO - markdown_to_word:18 -   [DOCX] Reference style ka istemal: reference.docx
+2025-09-23 12:35:41 - app - INFO - write_word_document:58 -   [SUCCESS] Wrote DOCX file to: temp_run_24148\docs_repo\code_monitor\utils.docx
+2025-09-23 12:35:41 - app - INFO - doc_updater:160 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-23 12:35:41 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_24148\docs_repo...
+2025-09-23 12:35:52 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-23 12:35:52 - app - INFO - doc_updater:164 -   [SUCCESS] Pushed changes with message: 'docs: Initial documentation generation'
+2025-09-23 12:35:52 - app - INFO - doc_updater:169 - --- Documentation Update Node Finished ---
+2025-09-23 12:35:52 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-23 12:35:52 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-23 12:35:52 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-23 12:54:29 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-23 12:54:29 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-23 12:54:29 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-23 12:54:29 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-23 12:54:54 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-23 12:54:54 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-23 12:54:54 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_init_32328\source...
+2025-09-23 12:54:56 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 12:54:56 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/docs-repo.git to temp_init_32328\docs...
+2025-09-23 12:54:58 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/docs-repo.git.
+2025-09-23 12:55:04 - app - INFO - main:308 - Initialization poora hua.
+2025-09-23 12:55:04 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-23 12:55:04 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_32328
+2025-09-23 12:55:06 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_32328
+2025-09-23 12:55:06 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-23 12:55:07 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-23 12:55:07 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-23 12:55:07 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-23 12:55:07 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-23 12:55:07 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_run_32328\source_repo...
+2025-09-23 12:55:09 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 12:55:09 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/docs-repo.git to temp_run_32328\docs_repo...
+2025-09-23 12:55:12 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/docs-repo.git.
+2025-09-23 12:55:12 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_32328\docs_repo\code_monitor\analyzer.docx
+2025-09-23 12:55:14 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_32328\docs_repo\code_monitor\analyzer.docx to Markdown.
+2025-09-23 12:55:14 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_32328\docs_repo\code_monitor\config.docx
+2025-09-23 12:55:15 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_32328\docs_repo\code_monitor\config.docx to Markdown.
+2025-09-23 12:55:15 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_32328\docs_repo\code_monitor\main.docx
+2025-09-23 12:55:15 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_32328\docs_repo\code_monitor\main.docx to Markdown.
+2025-09-23 12:55:15 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_32328\docs_repo\code_monitor\test.docx
+2025-09-23 12:55:16 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_32328\docs_repo\code_monitor\test.docx to Markdown.
+2025-09-23 12:55:16 - app - INFO - convert_docx_to_md:9 - Converting DOCX to Markdown: temp_run_32328\docs_repo\code_monitor\utils.docx
+2025-09-23 12:55:16 - app - INFO - convert_docx_to_md:13 - Successfully converted temp_run_32328\docs_repo\code_monitor\utils.docx to Markdown.
+2025-09-23 12:55:16 - app - INFO - initial_clone_and_read:68 -   [STATE] Documentation repo is not empty. Triggering INCREMENTAL UPDATE workflow.
+2025-09-23 12:55:16 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-23 12:55:16 - app - INFO - decide_workflow:16 -   [DECISION] -> Path: Incremental Update
+2025-09-23 12:55:16 - app - INFO - git_monitor:26 - --- 👁️ Starting Git Monitor Node (Incremental Update) ---
+2025-09-23 12:55:16 - app - INFO - git_monitor:54 -   [DIFF] Comparing commits from 1a169db0400747ca60eb75f65f768cc37c0f63f1 to 6972095e02bf1a7f830062957f75bdd2bb92ac6b
+2025-09-23 12:55:16 - app - INFO - get_git_diff:50 - Getting git diff between 1a169db0400747ca60eb75f65f768cc37c0f63f1 and 6972095e02bf1a7f830062957f75bdd2bb92ac6b in temp_run_32328\source_repo...
+2025-09-23 12:55:17 - app - ERROR - get_git_diff:60 - Failed to get git diff: fatal: bad object 1a169db0400747ca60eb75f65f768cc37c0f63f1
+
+2025-09-23 12:55:17 - app - INFO - diff_parser:68 - --- 📄 Starting Advanced Git Diff Parser Node ---
+2025-09-23 12:55:17 - app - INFO - diff_parser:74 -   [INFO] No diff content to parse. Skipping.
+2025-09-23 12:55:17 - app - INFO - snippet_generator:28 - --- ✨ Starting Context-Aware Snippet Generator Node ---
+2025-09-23 12:55:17 - app - WARNING - snippet_generator:34 - Document karne ke liye koi badlaav nahi mila. Skipping.
+2025-09-23 12:55:17 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-23 12:55:17 - app - WARNING - doc_updater:123 - Docs repo path or snippets are missing. Skipping.
+2025-09-23 12:55:17 - app - ERROR - run_pipeline:255 -   [ERROR] Workflow failed: Failed to get git diff.
+2025-09-23 12:55:17 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-23 12:55:17 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-23 12:57:48 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-23 12:57:48 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-23 12:57:48 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-23 12:57:48 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-23 12:58:01 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-23 12:58:01 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-23 12:58:01 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_init_42676\source...
+2025-09-23 12:58:03 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 12:58:03 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/docs-repo.git to temp_init_42676\docs...
+2025-09-23 12:58:04 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/docs-repo.git.
+2025-09-23 12:58:09 - app - INFO - main:308 - Initialization poora hua.
+2025-09-23 12:58:09 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-23 12:58:09 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_42676
+2025-09-23 12:58:11 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_42676
+2025-09-23 12:58:11 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-23 12:58:12 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-23 12:58:12 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-23 12:58:12 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-23 12:58:12 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-23 12:58:12 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_run_42676\source_repo...
+2025-09-23 12:58:14 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 12:58:14 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/docs-repo.git to temp_run_42676\docs_repo...
+2025-09-23 12:58:17 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/docs-repo.git.
+2025-09-23 12:58:17 - app - INFO - initial_clone_and_read:77 -   [STATE] Documentation repo is empty. Triggering INITIAL RUN workflow.
+2025-09-23 12:58:17 - app - INFO - initial_clone_and_read:90 - Found 3 code files for initial documentation.
+2025-09-23 12:58:17 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-23 12:58:17 - app - INFO - decide_workflow:19 -   [DECISION] -> Path: Initial Documentation
+2025-09-23 12:58:17 - app - INFO - document_generator:14 - --- 🧠 Starting Documentation Generator Node (File-by-File) ---
+2025-09-23 12:58:17 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_one.py
+2025-09-23 12:58:17 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 12:58:31 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 12:58:31 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_one.py
+2025-09-23 12:58:31 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_three.py
+2025-09-23 12:58:31 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 12:58:44 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 12:58:44 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_three.py
+2025-09-23 12:58:44 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_two.py
+2025-09-23 12:58:44 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 12:59:00 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 12:59:00 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_two.py
+2025-09-23 12:59:00 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-23 12:59:03 - app - INFO - doc_updater:150 -   [MODE] Running in Initial Run mode (Full File Write).
+2025-09-23 12:59:03 - app - INFO - write_full_documentation:48 -   [SUCCESS] Wrote MD file to: temp_run_42676\docs_repo\markdown\random_module_one.md
+2025-09-23 12:59:03 - app - INFO - markdown_to_word:19 -   [DOCX] Using reference style: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 12:59:04 - app - INFO - write_word_document:59 -   [SUCCESS] Wrote DOCX file to: temp_run_42676\docs_repo\random_module_one.docx
+2025-09-23 12:59:04 - app - INFO - write_full_documentation:48 -   [SUCCESS] Wrote MD file to: temp_run_42676\docs_repo\markdown\random_module_three.md
+2025-09-23 12:59:04 - app - INFO - markdown_to_word:19 -   [DOCX] Using reference style: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 12:59:05 - app - INFO - write_word_document:59 -   [SUCCESS] Wrote DOCX file to: temp_run_42676\docs_repo\random_module_three.docx
+2025-09-23 12:59:05 - app - INFO - write_full_documentation:48 -   [SUCCESS] Wrote MD file to: temp_run_42676\docs_repo\markdown\random_module_two.md
+2025-09-23 12:59:05 - app - INFO - markdown_to_word:19 -   [DOCX] Using reference style: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 12:59:06 - app - INFO - write_word_document:59 -   [SUCCESS] Wrote DOCX file to: temp_run_42676\docs_repo\random_module_two.docx
+2025-09-23 12:59:06 - app - INFO - doc_updater:160 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-23 12:59:06 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_42676\docs_repo...
+2025-09-23 12:59:16 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-23 12:59:16 - app - INFO - doc_updater:164 -   [SUCCESS] Pushed changes with message: 'docs: Initial documentation generation'
+2025-09-23 12:59:16 - app - INFO - doc_updater:169 - --- Documentation Update Node Finished ---
+2025-09-23 12:59:16 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-23 12:59:16 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-23 12:59:16 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-23 13:16:52 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-23 13:16:52 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-23 13:16:52 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-23 13:16:52 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-23 13:17:08 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-23 13:17:08 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-23 13:17:08 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_init_23316\source...
+2025-09-23 13:17:10 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 13:17:10 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/docs-repo.git to temp_init_23316\docs...
+2025-09-23 13:17:11 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/docs-repo.git.
+2025-09-23 13:17:18 - app - INFO - main:308 - Initialization poora hua.
+2025-09-23 13:17:18 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-23 13:17:18 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_23316
+2025-09-23 13:17:20 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_23316
+2025-09-23 13:17:20 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-23 13:17:22 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-23 13:17:22 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-23 13:17:22 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-23 13:17:22 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-23 13:17:22 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_run_23316\source_repo...
+2025-09-23 13:17:24 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 13:17:24 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/docs-repo.git to temp_run_23316\docs_repo...
+2025-09-23 13:17:26 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/docs-repo.git.
+2025-09-23 13:17:26 - app - INFO - initial_clone_and_read:77 -   [STATE] Documentation repo is empty. Triggering INITIAL RUN workflow.
+2025-09-23 13:17:26 - app - INFO - initial_clone_and_read:90 - Found 3 code files for initial documentation.
+2025-09-23 13:17:26 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-23 13:17:26 - app - INFO - decide_workflow:19 -   [DECISION] -> Path: Initial Documentation
+2025-09-23 13:17:26 - app - INFO - document_generator:14 - --- 🧠 Starting Documentation Generator Node (File-by-File) ---
+2025-09-23 13:17:26 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_one.py
+2025-09-23 13:17:26 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 13:17:40 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 13:17:40 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_one.py
+2025-09-23 13:17:40 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_three.py
+2025-09-23 13:17:40 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 13:17:52 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 13:17:52 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_three.py
+2025-09-23 13:17:52 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_two.py
+2025-09-23 13:17:52 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 13:18:04 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 13:18:04 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_two.py
+2025-09-23 13:18:04 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-23 13:18:08 - app - INFO - doc_updater:150 -   [MODE] Running in Initial Run mode (Full File Write).
+2025-09-23 13:18:08 - app - INFO - write_full_documentation:80 -   [SUCCESS] Wrote MD file to: temp_run_23316\docs_repo\markdown\random_module_one.md
+2025-09-23 13:18:08 - app - INFO - markdown_to_word:27 -   [DOCX] Using reference style: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 13:18:08 - app - INFO - markdown_to_word:33 -   [DOCX] Reference document validated successfully
+2025-09-23 13:18:10 - app - INFO - markdown_to_word:60 -   [SUCCESS] Created DOCX file: temp_run_23316\docs_repo\random_module_one.docx
+2025-09-23 13:18:10 - app - INFO - write_word_document:96 -   [SUCCESS] Wrote DOCX file to: temp_run_23316\docs_repo\random_module_one.docx
+2025-09-23 13:18:10 - app - INFO - write_full_documentation:80 -   [SUCCESS] Wrote MD file to: temp_run_23316\docs_repo\markdown\random_module_three.md
+2025-09-23 13:18:10 - app - INFO - markdown_to_word:27 -   [DOCX] Using reference style: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 13:18:10 - app - INFO - markdown_to_word:33 -   [DOCX] Reference document validated successfully
+2025-09-23 13:18:11 - app - INFO - markdown_to_word:60 -   [SUCCESS] Created DOCX file: temp_run_23316\docs_repo\random_module_three.docx
+2025-09-23 13:18:11 - app - INFO - write_word_document:96 -   [SUCCESS] Wrote DOCX file to: temp_run_23316\docs_repo\random_module_three.docx
+2025-09-23 13:18:11 - app - INFO - write_full_documentation:80 -   [SUCCESS] Wrote MD file to: temp_run_23316\docs_repo\markdown\random_module_two.md
+2025-09-23 13:18:11 - app - INFO - markdown_to_word:27 -   [DOCX] Using reference style: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 13:18:11 - app - INFO - markdown_to_word:33 -   [DOCX] Reference document validated successfully
+2025-09-23 13:18:11 - app - INFO - markdown_to_word:60 -   [SUCCESS] Created DOCX file: temp_run_23316\docs_repo\random_module_two.docx
+2025-09-23 13:18:11 - app - INFO - write_word_document:96 -   [SUCCESS] Wrote DOCX file to: temp_run_23316\docs_repo\random_module_two.docx
+2025-09-23 13:18:11 - app - INFO - doc_updater:160 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-23 13:18:11 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_23316\docs_repo...
+2025-09-23 13:18:21 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-23 13:18:21 - app - INFO - doc_updater:164 -   [SUCCESS] Pushed changes with message: 'docs: Initial documentation generation'
+2025-09-23 13:18:21 - app - INFO - doc_updater:169 - --- Documentation Update Node Finished ---
+2025-09-23 13:18:21 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-23 13:18:21 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-23 13:18:21 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-23 13:22:50 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-23 13:22:50 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-23 13:22:50 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-23 13:22:50 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-23 13:23:06 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-23 13:23:06 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-23 13:23:06 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_init_42748\source...
+2025-09-23 13:23:08 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 13:23:08 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/docs-repo.git to temp_init_42748\docs...
+2025-09-23 13:23:11 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/docs-repo.git.
+2025-09-23 13:23:16 - app - INFO - main:308 - Initialization poora hua.
+2025-09-23 13:23:16 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-23 13:23:16 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_42748
+2025-09-23 13:23:18 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_42748
+2025-09-23 13:23:18 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-23 13:23:19 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-23 13:23:19 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-23 13:23:19 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-23 13:23:20 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-23 13:23:20 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_run_42748\source_repo...
+2025-09-23 13:23:22 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 13:23:22 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/docs-repo.git to temp_run_42748\docs_repo...
+2025-09-23 13:23:23 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/docs-repo.git.
+2025-09-23 13:23:23 - app - INFO - initial_clone_and_read:77 -   [STATE] Documentation repo is empty. Triggering INITIAL RUN workflow.
+2025-09-23 13:23:23 - app - INFO - initial_clone_and_read:90 - Found 3 code files for initial documentation.
+2025-09-23 13:23:23 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-23 13:23:23 - app - INFO - decide_workflow:19 -   [DECISION] -> Path: Initial Documentation
+2025-09-23 13:23:23 - app - INFO - document_generator:14 - --- 🧠 Starting Documentation Generator Node (File-by-File) ---
+2025-09-23 13:23:23 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_one.py
+2025-09-23 13:23:23 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 13:23:37 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 13:23:37 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_one.py
+2025-09-23 13:23:37 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_three.py
+2025-09-23 13:23:37 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 13:23:53 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 13:23:53 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_three.py
+2025-09-23 13:23:53 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_two.py
+2025-09-23 13:23:53 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 13:24:05 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 13:24:05 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_two.py
+2025-09-23 13:24:05 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-23 13:24:10 - app - INFO - doc_updater:150 -   [MODE] Running in Initial Run mode (Full File Write).
+2025-09-23 13:24:10 - app - INFO - write_full_documentation:80 -   [SUCCESS] Wrote MD file to: temp_run_42748\docs_repo\markdown\random_module_one.md
+2025-09-23 13:24:10 - app - INFO - markdown_to_word:27 -   [DOCX] Using reference style: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 13:24:10 - app - INFO - markdown_to_word:33 -   [DOCX] Reference document validated successfully
+2025-09-23 13:24:12 - app - INFO - markdown_to_word:60 -   [SUCCESS] Created DOCX file: temp_run_42748\docs_repo\random_module_one.docx
+2025-09-23 13:24:12 - app - INFO - write_word_document:96 -   [SUCCESS] Wrote DOCX file to: temp_run_42748\docs_repo\random_module_one.docx
+2025-09-23 13:24:12 - app - INFO - write_full_documentation:80 -   [SUCCESS] Wrote MD file to: temp_run_42748\docs_repo\markdown\random_module_three.md
+2025-09-23 13:24:12 - app - INFO - markdown_to_word:27 -   [DOCX] Using reference style: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 13:24:12 - app - INFO - markdown_to_word:33 -   [DOCX] Reference document validated successfully
+2025-09-23 13:24:13 - app - INFO - markdown_to_word:60 -   [SUCCESS] Created DOCX file: temp_run_42748\docs_repo\random_module_three.docx
+2025-09-23 13:24:13 - app - INFO - write_word_document:96 -   [SUCCESS] Wrote DOCX file to: temp_run_42748\docs_repo\random_module_three.docx
+2025-09-23 13:24:13 - app - INFO - write_full_documentation:80 -   [SUCCESS] Wrote MD file to: temp_run_42748\docs_repo\markdown\random_module_two.md
+2025-09-23 13:24:13 - app - INFO - markdown_to_word:27 -   [DOCX] Using reference style: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 13:24:13 - app - INFO - markdown_to_word:33 -   [DOCX] Reference document validated successfully
+2025-09-23 13:24:14 - app - INFO - markdown_to_word:60 -   [SUCCESS] Created DOCX file: temp_run_42748\docs_repo\random_module_two.docx
+2025-09-23 13:24:14 - app - INFO - write_word_document:96 -   [SUCCESS] Wrote DOCX file to: temp_run_42748\docs_repo\random_module_two.docx
+2025-09-23 13:24:14 - app - INFO - doc_updater:160 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-23 13:24:14 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_42748\docs_repo...
+2025-09-23 13:24:23 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-23 13:24:23 - app - INFO - doc_updater:164 -   [SUCCESS] Pushed changes with message: 'docs: Initial documentation generation'
+2025-09-23 13:24:23 - app - INFO - doc_updater:169 - --- Documentation Update Node Finished ---
+2025-09-23 13:24:23 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-23 13:24:23 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-23 13:24:23 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-23 13:49:37 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-23 13:49:37 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-23 13:49:37 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-23 13:49:37 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-23 13:49:37 - app - INFO - convert_md_file_to_docx_with_reference:116 - Converting MD file to DOCX: READMET.md -> README_converted.docx
+2025-09-23 13:49:37 - app - INFO - convert_md_file_to_docx_with_reference:137 - Using reference document for styling: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 13:49:40 - app - INFO - convert_md_file_to_docx_with_reference:156 - Successfully converted MD file to DOCX: README_converted.docx
+2025-09-23 13:54:10 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-23 13:54:10 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-23 13:54:10 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-23 13:54:10 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-23 13:54:11 - app - INFO - create_styled_document_from_template:213 -   [STYLED] Using template: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 13:54:13 - app - INFO - create_styled_document_from_template:241 -   [SUCCESS] Created styled document: README_converted.docx
+2025-09-23 13:57:40 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-23 13:57:40 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-23 13:57:40 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-23 13:57:40 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-23 13:57:40 - app - INFO - create_styled_document_from_template:213 -   [STYLED] Using template: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 13:57:41 - app - INFO - create_styled_document_from_template:241 -   [SUCCESS] Created styled document: README_converted.docx
+2025-09-23 13:59:53 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-23 13:59:53 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-23 13:59:53 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-23 13:59:53 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-23 13:59:53 - app - INFO - create_styled_document_from_template:213 -   [STYLED] Using template: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 13:59:54 - app - INFO - create_styled_document_from_template:241 -   [SUCCESS] Created styled document: README_converted.docx
+2025-09-23 14:02:14 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-23 14:02:14 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-23 14:02:14 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-23 14:02:14 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-23 14:02:14 - app - INFO - create_styled_document_from_template:213 -   [STYLED] Using template: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 14:02:15 - app - INFO - create_styled_document_from_template:241 -   [SUCCESS] Created styled document: README_converted.docx
+2025-09-23 14:42:12 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-23 14:42:12 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-23 14:42:12 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-23 14:42:12 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-23 14:45:06 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-23 14:45:06 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-23 14:45:06 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_init_25564\source...
+2025-09-23 14:45:09 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 14:45:09 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadowdocs-repo.git to temp_init_25564\docs...
+2025-09-23 14:45:10 - app - ERROR - clone_repo:33 - Failed to clone repository: https://github.com/DrDarkShadowdocs-repo.git
+2025-09-23 14:45:10 - app - ERROR - clone_repo:34 - Git Error: Cloning into 'temp_init_25564\docs'...
+remote: Not Found
+fatal: repository 'https://github.com/DrDarkShadowdocs-repo.git/' not found
+
+2025-09-23 14:45:10 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-23 14:45:10 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_25564
+2025-09-23 14:45:12 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_25564
+2025-09-23 14:45:12 - app - ERROR - main:394 - Critical error in main function: Initialization ke liye docs repo clone nahi ho saki.
+2025-09-23 14:45:12 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---
+2025-09-23 14:45:38 - app - INFO - setup:231 - 🚀 Logger 'app' initialized successfully!
+2025-09-23 14:45:38 - app - INFO - setup:232 - 📁 Log directory: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\logs
+2025-09-23 14:45:38 - app - INFO - setup:233 - 🔧 Console level: INFO
+2025-09-23 14:45:38 - app - INFO - setup:234 - 📄 File level: DEBUG
+2025-09-23 14:46:06 - app - INFO - main:290 - Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...
+2025-09-23 14:46:06 - app - INFO - main:299 - One-time setup ke liye repositories clone ki jaa rahi hain...
+2025-09-23 14:46:06 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_init_20344\source...
+2025-09-23 14:46:08 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 14:46:08 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/docs-repo.git to temp_init_20344\docs...
+2025-09-23 14:46:09 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/docs-repo.git.
+2025-09-23 14:46:15 - app - INFO - main:308 - Initialization poora hua.
+2025-09-23 14:46:15 - app - INFO - main:313 - Initialization se temporary directories ko clean up kiya jaa raha hai...
+2025-09-23 14:46:15 - app - INFO - robust_rmtree:106 - Directory hatane ki koshish: temp_init_20344
+2025-09-23 14:46:17 - app - INFO - robust_rmtree:122 - Directory safaltapoorvak hatayi gayi: temp_init_20344
+2025-09-23 14:46:17 - app - INFO - main:321 - --- 🔧 Building LangGraph workflow ---
+2025-09-23 14:46:18 - app - INFO - main:323 - --- ✅ Graph built successfully ---
+2025-09-23 14:46:18 - app - INFO - main:326 - --- 🚀 Starting Initial Documentation Run ---
+2025-09-23 14:46:18 - app - INFO - run_pipeline:246 - --- 🚀 Invoking LangGraph Workflow ---
+2025-09-23 14:46:19 - app - INFO - initial_clone_and_read:20 - --- 🕵️ Starting Initial Cloner & State Checker Node ---
+2025-09-23 14:46:19 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/source-code.git to temp_run_20344\source_repo...
+2025-09-23 14:46:21 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/source-code.git.
+2025-09-23 14:46:21 - app - INFO - clone_repo:23 - Cloning repository from https://github.com/DrDarkShadow/docs-repo.git to temp_run_20344\docs_repo...
+2025-09-23 14:46:22 - app - INFO - clone_repo:30 - Successfully cloned https://github.com/DrDarkShadow/docs-repo.git.
+2025-09-23 14:46:22 - app - INFO - initial_clone_and_read:77 -   [STATE] Documentation repo is empty. Triggering INITIAL RUN workflow.
+2025-09-23 14:46:22 - app - INFO - initial_clone_and_read:90 - Found 3 code files for initial documentation.
+2025-09-23 14:46:22 - app - INFO - decide_workflow:11 - --- 🧭 Making a decision based on repository state ---
+2025-09-23 14:46:22 - app - INFO - decide_workflow:19 -   [DECISION] -> Path: Initial Documentation
+2025-09-23 14:46:22 - app - INFO - document_generator:14 - --- 🧠 Starting Documentation Generator Node (File-by-File) ---
+2025-09-23 14:46:23 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_one.py
+2025-09-23 14:46:23 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 14:46:36 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 14:46:36 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_one.py
+2025-09-23 14:46:36 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_three.py
+2025-09-23 14:46:36 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 14:46:50 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 14:46:50 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_three.py
+2025-09-23 14:46:50 - app - INFO - document_generator:24 - Processing file for full documentation: random_module_two.py
+2025-09-23 14:46:50 - app - INFO - get_llm_response:68 - Sending prompt to Gemini model...
+2025-09-23 14:47:03 - app - INFO - get_llm_response:70 - Successfully received response from Gemini.
+2025-09-23 14:47:03 - app - INFO - document_generator:46 -   > Generated full documentation for: random_module_two.py
+2025-09-23 14:47:03 - app - INFO - doc_updater:116 - --- ✍️ Starting Universal Documentation Updater Node ---
+2025-09-23 14:47:06 - app - INFO - doc_updater:150 -   [MODE] Running in Initial Run mode (Full File Write).
+2025-09-23 14:47:06 - app - INFO - write_full_documentation:80 -   [SUCCESS] Wrote MD file to: temp_run_20344\docs_repo\markdown\random_module_one.md
+2025-09-23 14:47:06 - app - INFO - markdown_to_word:27 -   [DOCX] Using reference style: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 14:47:06 - app - INFO - markdown_to_word:33 -   [DOCX] Reference document validated successfully
+2025-09-23 14:47:09 - app - INFO - markdown_to_word:60 -   [SUCCESS] Created DOCX file: temp_run_20344\docs_repo\random_module_one.docx
+2025-09-23 14:47:09 - app - INFO - write_word_document:96 -   [SUCCESS] Wrote DOCX file to: temp_run_20344\docs_repo\random_module_one.docx
+2025-09-23 14:47:09 - app - INFO - write_full_documentation:80 -   [SUCCESS] Wrote MD file to: temp_run_20344\docs_repo\markdown\random_module_three.md
+2025-09-23 14:47:09 - app - INFO - markdown_to_word:27 -   [DOCX] Using reference style: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 14:47:09 - app - INFO - markdown_to_word:33 -   [DOCX] Reference document validated successfully
+2025-09-23 14:47:10 - app - INFO - markdown_to_word:60 -   [SUCCESS] Created DOCX file: temp_run_20344\docs_repo\random_module_three.docx
+2025-09-23 14:47:10 - app - INFO - write_word_document:96 -   [SUCCESS] Wrote DOCX file to: temp_run_20344\docs_repo\random_module_three.docx
+2025-09-23 14:47:10 - app - INFO - write_full_documentation:80 -   [SUCCESS] Wrote MD file to: temp_run_20344\docs_repo\markdown\random_module_two.md
+2025-09-23 14:47:10 - app - INFO - markdown_to_word:27 -   [DOCX] Using reference style: C:\Users\PRATEEK G\Desktop\langgraph-doc-agent - Copy - Copy\reference.docx
+2025-09-23 14:47:10 - app - INFO - markdown_to_word:33 -   [DOCX] Reference document validated successfully
+2025-09-23 14:47:10 - app - INFO - markdown_to_word:60 -   [SUCCESS] Created DOCX file: temp_run_20344\docs_repo\random_module_two.docx
+2025-09-23 14:47:10 - app - INFO - write_word_document:96 -   [SUCCESS] Wrote DOCX file to: temp_run_20344\docs_repo\random_module_two.docx
+2025-09-23 14:47:10 - app - INFO - doc_updater:160 - --- 💾 Committing and Pushing Documentation Changes ---
+2025-09-23 14:47:10 - app - INFO - commit_and_push_changes:97 - Committing changes in temp_run_20344\docs_repo...
+2025-09-23 14:47:20 - app - INFO - commit_and_push_changes:106 - Successfully committed and pushed changes.
+2025-09-23 14:47:20 - app - INFO - doc_updater:164 -   [SUCCESS] Pushed changes with message: 'docs: Initial documentation generation'
+2025-09-23 14:47:20 - app - INFO - doc_updater:169 - --- Documentation Update Node Finished ---
+2025-09-23 14:47:20 - app - INFO - run_pipeline:257 -   [SUCCESS] Workflow iteration completed successfully.
+2025-09-23 14:47:20 - app - INFO - main:333 - --- ✅ Initial Documentation Generation Complete ---
+2025-09-23 14:47:20 - app - INFO - main:397 - --- 👋 Agent shutdown complete. Goodbye! ---

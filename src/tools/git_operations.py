@@ -95,8 +95,8 @@ def commit_and_push_changes(repo_path: Path, commit_message: str):
     """
     try:
         logger.info(f"Committing changes in {repo_path}...")
-        # Add all changes
-        subprocess.run(['git', '-C', str(repo_path), 'add', '.'], check=True)
+        # Add all changes (including new, modified, and deleted files)
+        subprocess.run(['git', '-C', str(repo_path), 'add', '-A'], check=True)
         
         # Commit with the given message
         subprocess.run(['git', '-C', str(repo_path), 'commit', '-m', commit_message], check=True)

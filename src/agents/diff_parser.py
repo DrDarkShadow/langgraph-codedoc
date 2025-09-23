@@ -1,12 +1,14 @@
 from src.utils.logger import logger
 from typing import Dict, List, Union, Optional
 import re
-
+import json
 from src.graph.state import DocumentationState
 from src.graph.state import FunctionInfo as StateFunctionInfo, ClassInfo as StateClassInfo
 from src.tools.code_parser.parser_agent import CodeParserAgent as ParserAgent
 from src.tools.code_parser.language_parsers.models import FunctionInfo as ParserFunctionInfo, ClassInfo as ParserClassInfo
 from src.tools.git_operations import get_file_content_from_commit
+from src.config import MAPPING_PATH # --- BADLAAV 1: Config se mapping path import karein ---
+
 
 # --- Helper functions for data transformation ---
 
@@ -72,6 +74,15 @@ def diff_parser(state: DocumentationState) -> Dict:
         logger.info("  [INFO] No diff content to parse. Skipping.")
         return {"parsed_code_changes": []}
 
+    # --- BADLAAV 2: Mapping file ko load karein ---
+    try:
+        with open(MAPPING_PATH, "r") as f:
+            mapping = json.load(f)
+    except FileNotFoundError:
+        mapping = {}
+        logger.warning("  [WARN] Mapping file nahi mili. Saare changes 'ADDED' maane jayenge.")
+    # -----------------------------------------
+
     parser = ParserAgent()
     changed_blocks: List[Union[StateFunctionInfo, StateClassInfo]] = []
     
@@ -126,14 +137,22 @@ def diff_parser(state: DocumentationState) -> Dict:
                 block_lines = set(range(block.start_line, block.end_line + 1))
                 
                 if not changed_lines.isdisjoint(block_lines):
+                    state_block = None
                     if isinstance(block, ParserClassInfo):
                         state_block = convert_parser_class_to_state_class(block, file_path)
-                        changed_blocks.append(state_block)
-                        logger.info(f"    [MATCH] Detected change in class: {state_block.doc_id}")
                     elif isinstance(block, ParserFunctionInfo):
                         state_block = convert_parser_func_to_state_func(block, file_path)
+                    
+                    if state_block:
+                        # --- BADLAAV 3: Change Type set karein ---
+                        if state_block.doc_id in mapping:
+                            state_block.change_type = "MODIFIED"
+                        else:
+                            state_block.change_type = "ADDED"
+                        # -----------------------------------------
+                        
                         changed_blocks.append(state_block)
-                        logger.info(f"    [MATCH] Detected change in function: {state_block.doc_id}")
+                        logger.info(f"  [MATCH] Detected change in {type(block).__name__}: {state_block.doc_id} ({state_block.change_type})")
 
         except Exception as e:
             logger.error(f"  [ERROR] Failed to parse diff for a file. Error: {e}", exc_info=True)

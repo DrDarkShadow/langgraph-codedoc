@@ -1,0 +1,47 @@
+{
+    "random_module_one.py::generate_random_integers": {
+        "doc_path": "temp_init_20344\\docs\\random_module_one.md",
+        "start_line": 5,
+        "end_line": 20
+    },
+    "random_module_one.py::choose_random_item": {
+        "doc_path": "temp_init_20344\\docs\\random_module_one.md",
+        "start_line": 23,
+        "end_line": 34
+    },
+    "random_module_one.py::shuffle_copy": {
+        "doc_path": "temp_init_20344\\docs\\random_module_one.md",
+        "start_line": 37,
+        "end_line": 48
+    },
+    "random_module_three.py::fibonacci": {
+        "doc_path": "temp_init_20344\\docs\\random_module_three.md",
+        "start_line": 4,
+        "end_line": 18
+    },
+    "random_module_three.py::invert_dictionary": {
+        "doc_path": "temp_init_20344\\docs\\random_module_three.md",
+        "start_line": 21,
+        "end_line": 32
+    },
+    "random_module_three.py::is_palindrome": {
+        "doc_path": "temp_init_20344\\docs\\random_module_three.md",
+        "start_line": 35,
+        "end_line": 45
+    },
+    "random_module_two.py::count_vowels": {
+        "doc_path": "temp_init_20344\\docs\\random_module_two.md",
+        "start_line": 4,
+        "end_line": 14
+    },
+    "random_module_two.py::pairwise_sum": {
+        "doc_path": "temp_init_20344\\docs\\random_module_two.md",
+        "start_line": 17,
+        "end_line": 34
+    },
+    "random_module_two.py::split_into_chunks": {
+        "doc_path": "temp_init_20344\\docs\\random_module_two.md",
+        "start_line": 37,
+        "end_line": 49
+    }
+}

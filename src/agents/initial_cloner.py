@@ -35,6 +35,31 @@ def initial_clone_and_read(state: DocumentationState) -> Dict:
        not git_operations.clone_repo(docs_url, docs_clone_path):
         return {"error_message": "Failed to clone one or both repositories."}
 
+    # --- ALWAYS CONVERT DOCX/XLSX ---
+    # This now runs on every execution, not just the initial one.
+    for root, dirs, files in os.walk(docs_clone_path):
+        if '.git' in dirs:
+            dirs.remove('.git')
+        
+        for filename in files:
+            file_path = Path(root) / filename
+            relative_path = file_path.relative_to(docs_clone_path)
+            markdown_dir = docs_clone_path / relative_path.parent / "markdown"
+            
+            if file_path.suffix == DOCX_EXTENSION:
+                readme_path = markdown_dir / f"{file_path.stem}.md"
+                if not readme_path.exists():
+                    markdown_dir.mkdir(parents=True, exist_ok=True)
+                    content = converter.convert_docx_to_md(file_path)
+                    readme_path.write_text(content, encoding='utf-8')
+                    
+            elif file_path.suffix == XLSX_EXTENSION:
+                readme_path = markdown_dir / f"{file_path.stem}.md"
+                if not readme_path.exists():
+                    markdown_dir.mkdir(parents=True, exist_ok=True)
+                    content = converter.convert_xlsx_to_md(file_path)
+                    readme_path.write_text(content, encoding='utf-8')
+
     # 3. ******** NEW: INCREMENTAL UPDATE CHECK *********
     # Check karein ki docs repo mein .md files hain ya nahi
     is_incremental_update = any(file.suffix == '.md' for file in docs_clone_path.rglob('*'))
@@ -63,29 +88,6 @@ def initial_clone_and_read(state: DocumentationState) -> Dict:
                         files_to_document[relative_path] = content
         
         logger.info(f"Found {len(files_to_document)} code files for initial documentation.")
-
-        # Convert .docx and .xlsx files to markdown
-        for root, dirs, files in os.walk(source_clone_path):
-            if '.git' in dirs:
-                dirs.remove('.git')
-            
-            for filename in files:
-                file_path = Path(root) / filename
-                relative_path = file_path.relative_to(source_clone_path)
-                markdown_dir = docs_clone_path / relative_path.parent / "markdown"
-                markdown_dir.mkdir(parents=True, exist_ok=True)
-                
-                if file_path.suffix == DOCX_EXTENSION:
-                    readme_path = markdown_dir / f"{file_path.stem}_docx.md"
-                    if not readme_path.exists():
-                        content = converter.convert_docx_to_md(file_path)
-                        readme_path.write_text(content, encoding='utf-8')
-                        
-                elif file_path.suffix == XLSX_EXTENSION:
-                    readme_path = markdown_dir / f"{file_path.stem}_xlsx.md"
-                    if not readme_path.exists():
-                        content = converter.convert_xlsx_to_md(file_path)
-                        readme_path.write_text(content, encoding='utf-8')
 
         return {
             "is_incremental_update": False,

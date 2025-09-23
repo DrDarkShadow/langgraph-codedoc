@@ -1,91 +1,114 @@
-import logging
-import shutil
+import os
 import sys
 import time
-import os
+import shutil
 import stat
 import subprocess
 import gc
+import re
 from pathlib import Path
-from src.utils.logger import logger
 
+from src.config import FAISS_INDEX_PATH, MAPPING_PATH #, CHUNK_MAP_PATH
+
+# Import blueprint creation function
+from src.scripts.create_index import create_initial_index_and_mapping 
+from src.tools import git_operations
+
+from src.utils.logger import logger
 from src.graph.builder import build_graph
 from src.graph.state import DocumentationState
 
-# Polling interval (in seconds). Har 5 minute mein check karega.
-POLLING_INTERVAL_SECONDS = 5
+# Polling interval (in seconds)
+POLLING_INTERVAL_SECONDS = 300  # 5 minutes
 
-def get_user_input():
+def validate_git_url(url):
     """
-    Asks the user for repository URLs interactively.
+    Validate if the provided URL is a valid Git repository URL.
     """
-    print("--- 🚀 Welcome to the CodeDoc Updater AI Agent ---")
+    # Common Git URL patterns
+    patterns = [
+        r'^https://github\.com/[\w\-\.]+/[\w\-\.]+(?:\.git)?/?$',
+        r'^git@github\.com:[\w\-\.]+/[\w\-\.]+(?:\.git)?$',
+        r'^https://gitlab\.com/[\w\-\.]+/[\w\-\.]+(?:\.git)?/?$',
+        r'^git@gitlab\.com:[\w\-\.]+/[\w\-\.]+(?:\.git)?$',
+        r'^https://bitbucket\.org/[\w\-\.]+/[\w\-\.]+(?:\.git)?/?$',
+        r'^git@bitbucket\.org:[\w\-\.]+/[\w\-\.]+(?:\.git)?$',
+        # Generic Git URL pattern
+        r'^(https?|git)://[\w\-\.]+(:\d+)?/[\w\-\./]+(?:\.git)?/?$',
+        r'^[\w\-\.]+@[\w\-\.]+(:\d+)?:[\w\-\./]+(?:\.git)?$'
+    ]
     
-    source_url = input("➡️  Please enter the URL of the SOURCE CODE repository: ").strip()
-    if not source_url or not source_url.endswith('.git'):
-        logging.error("❌ Invalid source repository URL. It must be a valid git URL ending in '.git'.")
-        sys.exit(1)
+    return any(re.match(pattern, url.strip()) for pattern in patterns)
 
-    docs_url = input("➡️  Please enter the URL of the DOCUMENTATION repository: ").strip()
-    if not docs_url or not docs_url.endswith('.git'):
-        logging.error("❌ Invalid documentation repository URL. It must be a valid git URL ending in '.git'.")
-        sys.exit(1)
+def get_repo_urls():
+    """
+    User se repository URLs ke baare mein poochta hai aur validate karta hai.
+    """
+    print("--- 🚀 CodeDoc Updater AI Agent mein aapka swagat hai ---")
+    print("📝 Kripya apne Git repository URLs provide karein:")
+    
+    while True:
+        source_url = input("➡️  Source Code repository ka Git URL daalein: ").strip()
+        if not source_url:
+            logger.error("❌ Source repository URL khali nahi ho sakta.")
+            continue
+        
+        if not validate_git_url(source_url):
+            logger.error("❌ Invalid Git URL format. Kripya valid Git repository URL daalein.")
+            logger.info("   Example: https://github.com/username/repo.git")
+            continue
+        break
+    
+    while True:
+        docs_url = input("➡️  Documentation repository ka Git URL daalein: ").strip()
+        if not docs_url:
+            logger.error("❌ Documentation repository URL khali nahi ho sakta.")
+            continue
+            
+        if not validate_git_url(docs_url):
+            logger.error("❌ Invalid Git URL format. Kripya valid Git repository URL daalein.")
+            logger.info("   Example: https://github.com/username/docs.git")
+            continue
+        break
         
     return source_url, docs_url
 
-
 def force_remove_readonly(func, path, exc_info):
     """
-    Error handler for shutil.rmtree that handles read-only files.
-    Used as onerror callback in shutil.rmtree.
+    Force remove readonly files/directories.
     """
     try:
-        # Make the file writable and try again
         os.chmod(path, stat.S_IWRITE | stat.S_IREAD)
         func(path)
     except Exception as e:
         logger.warning(f"Could not remove {path}: {e}")
 
-
 def kill_git_processes():
     """
-    Kill any lingering git processes that might be holding file locks.
-    This is particularly useful on Windows.
+    Kill any running Git processes that might be holding locks.
     """
     try:
-        if os.name == 'nt':  # Windows
-            subprocess.run(['taskkill', '/f', '/im', 'git.exe'], 
-                         capture_output=True, check=False)
-        else:  # Unix-like systems
-            subprocess.run(['pkill', '-f', 'git'], 
-                         capture_output=True, check=False)
+        if os.name == 'nt':
+            subprocess.run(['taskkill', '/f', '/im', 'git.exe'], capture_output=True, check=False)
+        else:
+            subprocess.run(['pkill', '-f', 'git'], capture_output=True, check=False)
     except Exception:
-        pass  # Ignore errors if process killing fails
-
+        pass
 
 def robust_rmtree(path, max_retries=10, retry_delay=2):
     """
-    A highly robust version of shutil.rmtree that handles Windows PermissionErrors
-    and other stubborn file system issues.
-    
-    Args:
-        path: Path to directory to remove
-        max_retries: Maximum number of deletion attempts
-        retry_delay: Delay between retries in seconds
+    Robust directory removal with multiple strategies and comprehensive error handling.
     """
     if not os.path.exists(path):
-        logger.info(f"Path {path} already doesn't exist, skipping cleanup.")
+        logger.info(f"Path {path} pehle se hi maujood nahi hai, cleanup skip kiya jaa raha hai.")
         return True
-
-    logger.info(f"Attempting to remove directory: {path}")
     
-    # First, try to kill any lingering git processes
+    logger.info(f"Directory hatane ki koshish: {path}")
     kill_git_processes()
     time.sleep(1)
-
+    
     for attempt in range(max_retries):
         try:
-            # Force garbage collection to release any file handles
             gc.collect()
             
             # Kill any git processes that might be holding locks
@@ -96,7 +119,7 @@ def robust_rmtree(path, max_retries=10, retry_delay=2):
             # Method 1: Try with onerror callback first
             if attempt < 3:
                 shutil.rmtree(path, onerror=force_remove_readonly)
-                logger.info(f"Successfully removed directory: {path}")
+                logger.info(f"Directory safaltapoorvak hatayi gayi: {path}")
                 return True
             
             # Method 2: Manually change permissions then delete
@@ -131,7 +154,7 @@ def robust_rmtree(path, max_retries=10, retry_delay=2):
                 
                 # Now try to remove
                 shutil.rmtree(path, ignore_errors=False)
-                logger.info(f"Successfully removed directory: {path}")
+                logger.info(f"Directory safaltapoorvak hatayi gayi: {path}")
                 return True
                 
             # Method 3: Use system commands as last resort
@@ -171,16 +194,15 @@ def robust_rmtree(path, max_retries=10, retry_delay=2):
         # Wait before retrying, with exponential backoff
         if attempt < max_retries - 1:
             wait_time = retry_delay * (2 ** min(attempt, 3))  # Cap at 16 seconds max
-            logger.info(f"Waiting {wait_time} seconds before retry...")
+            logger.info(f"Retry se pehle {wait_time} seconds intezaar kiya jaa raha hai...")
             time.sleep(wait_time)
     
     # If we get here, all attempts failed
-    logger.error(f"Failed to delete directory {path} after {max_retries} attempts.")
+    logger.error(f"{max_retries} koshishon ke baad directory {path} delete nahi ho saki.")
     logger.error("You may need to manually delete this directory later.")
     return False
 
-
-def cleanup_temp_directories(final_state: DocumentationState):
+# def cleanup_temp_directories(final_state: DocumentationState):
     """
     Clean up temporary directories with comprehensive error handling.
     """
@@ -217,9 +239,10 @@ def cleanup_temp_directories(final_state: DocumentationState):
     
     return cleanup_success
 
-
 def run_pipeline(app, initial_state: DocumentationState) -> DocumentationState:
-    """Runs one iteration of the graph and handles comprehensive cleanup."""
+    """
+    Runs one iteration of the graph and handles comprehensive cleanup.
+    """
     logger.info("--- 🚀 Invoking LangGraph Workflow ---")
     
     final_state_obj = None
@@ -239,22 +262,60 @@ def run_pipeline(app, initial_state: DocumentationState) -> DocumentationState:
         final_state_obj = initial_state
         final_state_obj.error_message = str(e)
     
-    # Always attempt cleanup, regardless of workflow success/failure
-    if final_state_obj:
-        cleanup_temp_directories(final_state_obj)
+    # # Always attempt cleanup, regardless of workflow success/failure
+    # if final_state_obj:
+    #     cleanup_temp_directories(final_state_obj)
     
     return final_state_obj
 
-
 def main():
-    """Main function with comprehensive error handling."""
+    """
+    Main function with comprehensive error handling and URL-based input.
+    """
     try:
         # Ensure polling_state.json exists
         state_file = Path("./polling_state.json")
         if not state_file.exists():
             state_file.write_text('{"last_commit_hash": null}')
 
-        source_repo_url, docs_repo_url = get_user_input()
+        # User se repository URLs lein
+        source_repo_url, docs_repo_url = get_repo_urls()
+        
+        # --- YAHAN BADLAAV HAI ---
+        # Ab hum config se paths check karenge
+        should_initialize = not (FAISS_INDEX_PATH.exists() and MAPPING_PATH.exists())
+
+        if should_initialize:
+            print("-" * 50)
+            logger.info("Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...")
+            
+            # Initialization ke liye temporary directories
+            temp_init_dir = Path(f"./temp_init_{os.getpid()}")
+            temp_source_path = temp_init_dir / "source"
+            temp_docs_path = temp_init_dir / "docs"
+            
+            try:
+                # Initialization ke liye repositories clone karein
+                logger.info("One-time setup ke liye repositories clone ki jaa rahi hain...")
+                if not git_operations.clone_repo(source_repo_url, temp_source_path):
+                    raise Exception("Initialization ke liye source repo clone nahi ho saki.")
+                if not git_operations.clone_repo(docs_repo_url, temp_docs_path):
+                    raise Exception("Initialization ke liye docs repo clone nahi ho saki.")
+
+                # Local paths ke saath function call karein
+                create_initial_index_and_mapping(str(temp_source_path), str(temp_docs_path))
+                
+                logger.info("Initialization poora hua.")
+                print("-" * 50)
+            
+            finally:
+                # Temporary directories ko clean up karein
+                logger.info("Initialization se temporary directories ko clean up kiya jaa raha hai...")
+                if temp_init_dir.exists():
+                    robust_rmtree(temp_init_dir)
+        else:
+            logger.info("Blueprint mil gaya. Agent seedhe shuru kiya jaa raha hai.")
+        # --- BADLAAV KHATM ---
         
         # Build graph only once
         logger.info("--- 🔧 Building LangGraph workflow ---")
@@ -265,73 +326,67 @@ def main():
         logger.info("--- 🚀 Starting Initial Documentation Run ---")
         initial_state = DocumentationState(
             source_repo_url=source_repo_url,
-            docs_repo_url=docs_repo_url,
-            is_incremental_update=False,
-            files_to_document={},
-            documentation_snippets={},
-            error_message=None,
-            commit_hash=None,
-            git_diff_content=None,
-            parsed_code_changes=[],
-            temp_source_clone_dir=None,
-            temp_docs_clone_dir=None
+            docs_repo_url=docs_repo_url
         )
         
-        run_pipeline(app, initial_state)
+        final_state = run_pipeline(app, initial_state)
         logger.info("--- ✅ Initial Documentation Generation Complete ---")
         
-        # # --- Continuous Polling Loop ---
-        # logger.info(f"--- 🔄 Starting Continuous Polling Mode (Interval: {POLLING_INTERVAL_SECONDS} seconds) ---")
+        # --- Continuous Polling Loop (Currently Disabled) ---
+        # Uncomment below section to enable continuous polling mode
+        """
+        logger.info(f"--- 🔄 Starting Continuous Polling Mode (Interval: {POLLING_INTERVAL_SECONDS} seconds) ---")
         
-        # consecutive_errors = 0
-        # max_consecutive_errors = 5
+        consecutive_errors = 0
+        max_consecutive_errors = 5
         
-        # while True:
-        #     try:
-        #         # Create incremental update state
-        #         incremental_state = DocumentationState(
-        #             source_repo_url=source_repo_url,
-        #             docs_repo_url=docs_repo_url,
-        #             is_incremental_update=True,
-        #             files_to_document={},
-        #             documentation_snippets={},
-        #             error_message=None,
-        #             commit_hash=None,
-        #             git_diff_content=None,
-        #             parsed_code_changes=[],
-        #             temp_source_clone_dir=None,
-        #             temp_docs_clone_dir=None
-        #         )
+        while True:
+            try:
+                # Create incremental update state
+                incremental_state = DocumentationState(
+                    source_repo_url=source_repo_url,
+                    docs_repo_url=docs_repo_url,
+                    is_incremental_update=True,
+                    files_to_document={},
+                    documentation_snippets={},
+                    error_message=None,
+                    commit_hash=None,
+                    git_diff_content=None,
+                    parsed_code_changes=[],
+                    temp_source_clone_dir=None,
+                    temp_docs_clone_dir=None
+                )
                 
-        #         # Run incremental update pipeline
-        #         result_state = run_pipeline(app, incremental_state)
+                # Run incremental update pipeline
+                result_state = run_pipeline(app, incremental_state)
                 
-        #         # Reset error counter on successful run
-        #         if result_state and not result_state.error_message:
-        #             consecutive_errors = 0
-        #         else:
-        #             consecutive_errors += 1
+                # Reset error counter on successful run
+                if result_state and not result_state.error_message:
+                    consecutive_errors = 0
+                else:
+                    consecutive_errors += 1
                     
-        #         # If too many consecutive errors, increase polling interval
-        #         if consecutive_errors >= max_consecutive_errors:
-        #             extended_interval = POLLING_INTERVAL_SECONDS * 3
-        #             logger.warning(f"Too many consecutive errors. Extending polling interval to {extended_interval} seconds.")
-        #             time.sleep(extended_interval)
-        #             consecutive_errors = 0  # Reset counter
-        #         else:
-        #             logger.info(f"--- 😴 Sleeping for {POLLING_INTERVAL_SECONDS} seconds... Press Ctrl+C to stop. ---")
-        #             time.sleep(POLLING_INTERVAL_SECONDS)
+                # If too many consecutive errors, increase polling interval
+                if consecutive_errors >= max_consecutive_errors:
+                    extended_interval = POLLING_INTERVAL_SECONDS * 3
+                    logger.warning(f"Too many consecutive errors. Extending polling interval to {extended_interval} seconds.")
+                    time.sleep(extended_interval)
+                    consecutive_errors = 0  # Reset counter
+                else:
+                    logger.info(f"--- 😴 Sleeping for {POLLING_INTERVAL_SECONDS} seconds... Press Ctrl+C to stop. ---")
+                    time.sleep(POLLING_INTERVAL_SECONDS)
                     
-        #     except KeyboardInterrupt:
-        #         logger.info("\n--- 🛑 User interrupted. Shutting down the agent. ---")
-        #         break
-        #     except Exception as e:
-        #         consecutive_errors += 1
-        #         logger.error(f"Unexpected error in polling loop: {e}")
-        #         if consecutive_errors >= max_consecutive_errors:
-        #             logger.error("Too many consecutive errors. Shutting down.")
-        #             break
-        #         time.sleep(POLLING_INTERVAL_SECONDS)
+            except KeyboardInterrupt:
+                logger.info("\n--- 🛑 User interrupted. Shutting down the agent. ---")
+                break
+            except Exception as e:
+                consecutive_errors += 1
+                logger.error(f"Unexpected error in polling loop: {e}")
+                if consecutive_errors >= max_consecutive_errors:
+                    logger.error("Too many consecutive errors. Shutting down.")
+                    break
+                time.sleep(POLLING_INTERVAL_SECONDS)
+        """
         
     except KeyboardInterrupt:
         logger.info("\n--- 🛑 User interrupted during setup. Shutting down. ---")
@@ -340,7 +395,6 @@ def main():
         sys.exit(1)
     finally:
         logger.info("--- 👋 Agent shutdown complete. Goodbye! ---")
-
 
 if __name__ == "__main__":
     main()

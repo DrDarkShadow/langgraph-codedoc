@@ -20,6 +20,9 @@ class FunctionInfo:
     # Aapke parser se aane wali semantic info
     calls_made: List[str] = field(default_factory=list)
     exceptions_raised: List[str] = field(default_factory=list)
+
+    # --- YEH BADLAAV HAI ---
+    change_type: str = "UNKNOWN"  # Can be "ADDED", "MODIFIED", "DELETED"
     
     def to_dict(self):
         """Converts the dataclass to a dictionary for prompts."""
@@ -42,6 +45,9 @@ class ClassInfo:
     properties: List[Dict[str, Any]]
     start_line: int
     end_line: int
+
+     # --- YEH BADLAAV HAI ---
+    change_type: str = "UNKNOWN"  # Can be "ADDED", "MODIFIED", "DELETED"
 
     def to_dict(self):
         """Converts the dataclass to a dictionary for prompts."""

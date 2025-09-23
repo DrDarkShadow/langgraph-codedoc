@@ -26,3 +26,6 @@ regex>=2023.6.3
 pypandoc
 python-docx
 openpyxl
+
+faiss-cpu
+sentence-transformers
