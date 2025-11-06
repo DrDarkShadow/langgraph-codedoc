@@ -1,31 +1,41 @@
-requests
-python-dotenv
-flask
-gunicorn
-fastapi 
-uvicorn 
-pydantic 
-python-multipart
-webhooks
-GitPython
-tree-sitter  # Use the latest version
-rich
-pytest
+# LLM / AI / Code analysis
 
-# LangChain and LangGraph for AI orchestration
-langchain
-langgraph
-langsmith
+# CLI & utilities
+click
+colorama
+prettytable
+tqdm
 
-#NLP techniques
-docstring-parser
-nltk>=3.8.1
-spacy>=3.6.0
-regex>=2023.6.3
+# Git interface
+gitpython
 
-pypandoc
-python-docx
+# Logging
+loguru
+
+# Validation & Settings
+pydantic
+pydantic-settings
+
+# Language ISO validation
+iso-639
+
+# Other dependencies
+markdown
+pandas
 openpyxl
+flask
+pypandoc
+tree-sitter==0.21.1
 
-faiss-cpu
-sentence-transformers
+## Langchain- Langgraph
+langgraph
+langchain
+langchain-core
+langchain-google-vertexai
+python-dotenv
+langchain-community
+google-cloud-aiplatform
+google-cloud-storage>=3.0.0
+python-docx
+google-auth
+fastapi

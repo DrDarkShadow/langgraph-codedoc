@@ -1,0 +1,61 @@
+2025-11-04 09:06:39.894 | ERROR    | runner:run:307 - Error in workflow: '__start__'
+2025-11-04 09:12:51.462 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\Main.java: Unsupported or undetected language: None
+2025-11-04 09:12:51.465 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\program.c: Unsupported or undetected language: None
+2025-11-04 09:12:51.468 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\random_module_one.py: Unsupported or undetected language: None
+2025-11-04 09:12:51.472 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\random_module_two.py: Unsupported or undetected language: None
+2025-11-04 09:12:51.476 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\script.js: Unsupported or undetected language: None
+2025-11-04 09:21:22.743 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\Main.java: Unsupported or undetected language: None
+2025-11-04 09:21:22.745 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\program.c: Unsupported or undetected language: None
+2025-11-04 09:21:22.746 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\random_module_one.py: Unsupported or undetected language: None
+2025-11-04 09:21:22.749 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\random_module_two.py: Unsupported or undetected language: None
+2025-11-04 09:21:22.751 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\script.js: Unsupported or undetected language: None
+2025-11-04 09:22:37.658 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse Main.java: Unsupported or undetected language: None
+2025-11-04 09:22:37.661 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse program.c: Unsupported or undetected language: None
+2025-11-04 09:22:37.664 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse random_module_one.py: Unsupported or undetected language: None
+2025-11-04 09:22:37.667 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse random_module_two.py: Unsupported or undetected language: None
+2025-11-04 09:22:37.670 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse script.js: Unsupported or undetected language: None
+2025-11-04 09:23:48.250 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\Main.java: Unsupported or undetected language: None
+2025-11-04 09:23:48.253 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\program.c: Unsupported or undetected language: None
+2025-11-04 09:23:48.257 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\random_module_one.py: Unsupported or undetected language: None
+2025-11-04 09:23:48.259 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\random_module_two.py: Unsupported or undetected language: None
+2025-11-04 09:23:48.262 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\script.js: Unsupported or undetected language: None
+2025-11-04 09:24:42.727 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\Main.java: Unsupported or undetected language: None
+2025-11-04 09:24:42.730 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\program.c: Unsupported or undetected language: None
+2025-11-04 09:24:42.733 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\random_module_one.py: Unsupported or undetected language: None
+2025-11-04 09:24:42.735 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\random_module_two.py: Unsupported or undetected language: None
+2025-11-04 09:24:42.738 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\script.js: Unsupported or undetected language: None
+2025-11-04 09:27:12.413 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\Main.java: Unsupported or undetected language: None
+2025-11-04 09:27:12.415 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\program.c: Unsupported or undetected language: None
+2025-11-04 09:27:12.417 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\random_module_one.py: Unsupported or undetected language: None
+2025-11-04 09:27:12.419 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\random_module_two.py: Unsupported or undetected language: None
+2025-11-04 09:27:12.423 | ERROR    | doc_meta_info:parse_reference:504 - Failed to parse run_results\source-code\script.js: Unsupported or undetected language: None
+2025-11-04 09:50:29.574 | ERROR    | runner:run:307 - Error in workflow: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://*****@github.com/DrDarkShadow/docs-repo.git run_results\docs_repo
+  stderr: 'fatal: destination path 'run_results\docs_repo' already exists and is not an empty directory.
+'
+2025-11-04 09:55:47.320 | ERROR    | runner:run:307 - Error in workflow: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://*****@github.com/DrDarkShadow/docs-repo.git run_results\docs_repo
+  stderr: 'fatal: destination path 'run_results\docs_repo' already exists and is not an empty directory.
+'
+2025-11-04 09:57:47.607 | ERROR    | runner:run:321 - Error in workflow: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://*****@github.com/DrDarkShadow/docs-repo.git run_results\docs_repo
+  stderr: 'fatal: destination path 'run_results\docs_repo' already exists and is not an empty directory.
+'
+2025-11-04 09:58:41.685 | ERROR    | runner:run:321 - Error in workflow: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://*****@github.com/DrDarkShadow/docs-repo.git run_results\docs_repo
+  stderr: 'fatal: destination path 'run_results\docs_repo' already exists and is not an empty directory.
+'
+2025-11-04 10:07:04.704 | ERROR    | webhook_handler:run:250 - Webhook failure threshold reached! Activating polling mode.
+2025-11-04 10:58:44.573 | ERROR    | webhook_handler:run:250 - Webhook failure threshold reached! Activating polling mode.
+2025-11-04 12:29:57.548 | ERROR    | monitoring_service:worker_process:68 - An unexpected error occurred in worker process 'DocGen-Worker': 
+2025-11-04 12:29:58.550 | ERROR    | monitoring_service:worker_process:68 - An unexpected error occurred in worker process 'DocGen-Worker': [WinError 232] The pipe is being closed
+2025-11-04 12:29:59.550 | ERROR    | monitoring_service:worker_process:68 - An unexpected error occurred in worker process 'DocGen-Worker': [WinError 232] The pipe is being closed
+2025-11-04 12:30:00.550 | ERROR    | monitoring_service:worker_process:68 - An unexpected error occurred in worker process 'DocGen-Worker': [WinError 232] The pipe is being closed
+2025-11-04 12:30:01.551 | ERROR    | monitoring_service:worker_process:68 - An unexpected error occurred in worker process 'DocGen-Worker': [WinError 232] The pipe is being closed
+2025-11-04 12:30:02.551 | ERROR    | monitoring_service:worker_process:68 - An unexpected error occurred in worker process 'DocGen-Worker': [WinError 232] The pipe is being closed
+2025-11-04 12:34:13.434 | ERROR    | utils.documentation_writer:markdown_to_word:89 -   [FAILED] Could not create DOCX file: run_results\docs_repo\Main.docx. Is Pandoc installed? Error: Pandoc died with exitcode "1" during conversion: pandoc: run_results\docs_repo\Main.docx: withBinaryFile: permission denied (Permission denied)
+
+2025-11-06 11:55:58.074 | ERROR    | file_handler:generate_overall_structure:186 - Alert: An error occurred while generating file structure for GE_Medical_AI_System_Report.docx: 'utf-8' codec can't decode byte 0xad in position 14: invalid start byte
+2025-11-06 11:55:58.079 | ERROR    | file_handler:generate_overall_structure:186 - Alert: An error occurred while generating file structure for GE_Medical_AI_System_Report.pdf: 'utf-8' codec can't decode byte 0x9c in position 141: invalid start byte
+2025-11-06 11:55:58.082 | ERROR    | file_handler:generate_overall_structure:186 - Alert: An error occurred while generating file structure for GE_Medical_AI_System_Report.xlsx: 'utf-8' codec can't decode byte 0xfd in position 15: invalid start byte
+2025-11-06 12:03:20.073 | ERROR    | file_handler:generate_overall_structure:186 - Alert: An error occurred while generating file structure for GE_Medical_AI_System_Report.docx: 'utf-8' codec can't decode byte 0xad in position 14: invalid start byte

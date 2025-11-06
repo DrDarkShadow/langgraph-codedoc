@@ -1,6 +1,0 @@
-{
-  "model_name": 384,
-  "metric": "cosine",
-  "total_documents": 233,
-  "dimension": 384
-}

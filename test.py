@@ -1,29 +1,17 @@
-from pathlib import Path
-# 👈 CHANGE: Import the more advanced function from documentation_writer.py
-from src.utils.documentation_writer import create_styled_document_from_template
+from langchain_google_genai import ChatGoogleGenerativeAI
+import os
+from pydantic.v1 import SecretStr
+from dotenv import load_dotenv
 
-# Paths
-readme_path = Path("READMET.md")
-reference_docx = Path("reference.docx")
-output_docx = Path("README_converted.docx")
+# Load environment variables from .env file
+load_dotenv()
 
-# Read the markdown content from the file first
-try:
-    markdown_content = readme_path.read_text(encoding='utf-8')
-except FileNotFoundError:
-    print(f"❌ Error: Input file not found at {readme_path}")
-    exit()
+# Get the API key from the environment
+google_api_key = os.getenv('GOOGLE_API_KEY')
 
-# 👈 CHANGE: Call the function designed for creating a styled document
-success = create_styled_document_from_template(
-    markdown_content=markdown_content,
-    output_path=output_docx,
-    template_path=reference_docx, # This function uses 'template_path' as the argument name
-    include_toc=True,             # Explicitly include Table of Contents
-    number_sections=True          # Explicitly number the sections
-)
+# Initialize the model
+llm = ChatGoogleGenerativeAI(model='gemini-2.0-flash-exp')
 
-if success:
-    print(f"✅ Conversion successful! Check the styled file: {output_docx}")
-else:
-    print("❌ Conversion failed. Check logs for details.")
+# Invoke the model
+response = llm.invoke([{'role': 'user', 'content': 'Hello, are you working?'}])
+print(response.content)

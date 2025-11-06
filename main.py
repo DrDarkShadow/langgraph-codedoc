@@ -1,400 +1,308 @@
-import os
-import sys
-import time
-import shutil
-import stat
-import subprocess
-import gc
-import re
+# main.py
+from __future__ import annotations
+from importlib import metadata
 from pathlib import Path
+import click
+from pydantic import ValidationError
+from dotenv import load_dotenv
+import subprocess
+import time
+import atexit
+import threading
+from typing import TYPE_CHECKING, Optional, Any
+if TYPE_CHECKING:
+    pass
+import os
+from doc_meta_info import DocItem, MetaInfo
+from log import logger, setup_logger
+from settings import SettingsManager, LogLevel
+from utils.meta_info_utils import delete_fake_files, make_fake_files
+from project_manager import ProjectManager
+from monitoring_service import MonitoringService
+from webhook_manager import WebhookManager
 
-from src.config import FAISS_INDEX_PATH, MAPPING_PATH #, CHUNK_MAP_PATH
+try:
+    version_number = metadata.version("repoagent")
+except metadata.PackageNotFoundError:
+    version_number = "0.0.0"
 
-# Import blueprint creation function
-from src.scripts.create_index import create_initial_index_and_mapping 
-from src.tools import git_operations
 
-from src.utils.logger import logger
-from src.graph.builder import build_graph
-from src.graph.state import DocumentationState
+@click.group()
+@click.version_option(version_number)
+def cli():
+    """An LLM-Powered Framework for Repository-level Code Documentation Generation."""
+    load_dotenv()
 
-# Polling interval (in seconds)
-POLLING_INTERVAL_SECONDS = 300  # 5 minutes
 
-def validate_git_url(url):
-    """
-    Validate if the provided URL is a valid Git repository URL.
-    """
-    # Common Git URL patterns
-    patterns = [
-        r'^https://github\.com/[\w\-\.]+/[\w\-\.]+(?:\.git)?/?$',
-        r'^git@github\.com:[\w\-\.]+/[\w\-\.]+(?:\.git)?$',
-        r'^https://gitlab\.com/[\w\-\.]+/[\w\-\.]+(?:\.git)?/?$',
-        r'^git@gitlab\.com:[\w\-\.]+/[\w\-\.]+(?:\.git)?$',
-        r'^https://bitbucket\.org/[\w\-\.]+/[\w\-\.]+(?:\.git)?/?$',
-        r'^git@bitbucket\.org:[\w\-\.]+/[\w\-\.]+(?:\.git)?$',
-        # Generic Git URL pattern
-        r'^(https?|git)://[\w\-\.]+(:\d+)?/[\w\-\./]+(?:\.git)?/?$',
-        r'^[\w\-\.]+@[\w\-\.]+(:\d+)?:[\w\-\./]+(?:\.git)?$'
-    ]
-    
-    return any(re.match(pattern, url.strip()) for pattern in patterns)
-
-def get_repo_urls():
-    """
-    User se repository URLs ke baare mein poochta hai aur validate karta hai.
-    """
-    print("--- 🚀 CodeDoc Updater AI Agent mein aapka swagat hai ---")
-    print("📝 Kripya apne Git repository URLs provide karein:")
-    
-    while True:
-        source_url = input("➡️  Source Code repository ka Git URL daalein: ").strip()
-        if not source_url:
-            logger.error("❌ Source repository URL khali nahi ho sakta.")
-            continue
-        
-        if not validate_git_url(source_url):
-            logger.error("❌ Invalid Git URL format. Kripya valid Git repository URL daalein.")
-            logger.info("   Example: https://github.com/username/repo.git")
-            continue
-        break
-    
-    while True:
-        docs_url = input("➡️  Documentation repository ka Git URL daalein: ").strip()
-        if not docs_url:
-            logger.error("❌ Documentation repository URL khali nahi ho sakta.")
-            continue
-            
-        if not validate_git_url(docs_url):
-            logger.error("❌ Invalid Git URL format. Kripya valid Git repository URL daalein.")
-            logger.info("   Example: https://github.com/username/docs.git")
-            continue
-        break
-        
-    return source_url, docs_url
-
-def force_remove_readonly(func, path, exc_info):
-    """
-    Force remove readonly files/directories.
-    """
-    try:
-        os.chmod(path, stat.S_IWRITE | stat.S_IREAD)
-        func(path)
-    except Exception as e:
-        logger.warning(f"Could not remove {path}: {e}")
-
-def kill_git_processes():
-    """
-    Kill any running Git processes that might be holding locks.
-    """
-    try:
-        if os.name == 'nt':
-            subprocess.run(['taskkill', '/f', '/im', 'git.exe'], capture_output=True, check=False)
+def handle_setting_error(e: ValidationError):
+    """Handle configuration errors for settings."""
+    # Output more detailed field missing information, distinguish with colors
+    for error in e.errors():
+        field = error["loc"][-1]
+        if error["type"] == "missing":
+            message = click.style(
+                f"Missing required field `{field}`. Please set the `{field}` environment variable.",
+                fg="yellow",
+            )
         else:
-            subprocess.run(['pkill', '-f', 'git'], capture_output=True, check=False)
-    except Exception:
-        pass
+            message = click.style(error["msg"], fg="yellow")
+        click.echo(message, err=True, color=True)
 
-def robust_rmtree(path, max_retries=10, retry_delay=2):
-    """
-    Robust directory removal with multiple strategies and comprehensive error handling.
-    """
-    if not os.path.exists(path):
-        logger.info(f"Path {path} pehle se hi maujood nahi hai, cleanup skip kiya jaa raha hai.")
-        return True
-    
-    logger.info(f"Directory hatane ki koshish: {path}")
-    kill_git_processes()
-    time.sleep(1)
-    
-    for attempt in range(max_retries):
-        try:
-            gc.collect()
-            
-            # Kill any git processes that might be holding locks
-            if attempt > 0:
-                kill_git_processes()
-                time.sleep(1)
-            
-            # Method 1: Try with onerror callback first
-            if attempt < 3:
-                shutil.rmtree(path, onerror=force_remove_readonly)
-                logger.info(f"Directory safaltapoorvak hatayi gayi: {path}")
-                return True
-            
-            # Method 2: Manually change permissions then delete
-            elif attempt < 6:
-                logger.info(f"Attempt {attempt + 1}: Manually fixing permissions...")
-                
-                # Recursively make all files and directories writable
-                for root, dirs, files in os.walk(path, topdown=False):
-                    # Handle files
-                    for name in files:
-                        file_path = os.path.join(root, name)
-                        try:
-                            # Remove read-only attribute
-                            os.chmod(file_path, stat.S_IWRITE | stat.S_IREAD)
-                            # Try to remove hidden/system attributes on Windows
-                            if os.name == 'nt':
-                                subprocess.run(['attrib', '-H', '-S', '-R', file_path], 
-                                             capture_output=True, check=False)
-                        except Exception:
-                            pass
-                    
-                    # Handle directories
-                    for name in dirs:
-                        dir_path = os.path.join(root, name)
-                        try:
-                            os.chmod(dir_path, stat.S_IWRITE | stat.S_IREAD | stat.S_IEXEC)
-                            if os.name == 'nt':
-                                subprocess.run(['attrib', '-H', '-S', '-R', dir_path], 
-                                             capture_output=True, check=False)
-                        except Exception:
-                            pass
-                
-                # Now try to remove
-                shutil.rmtree(path, ignore_errors=False)
-                logger.info(f"Directory safaltapoorvak hatayi gayi: {path}")
-                return True
-                
-            # Method 3: Use system commands as last resort
-            else:
-                logger.warning(f"Attempt {attempt + 1}: Using system commands...")
-                try:
-                    if os.name == 'nt':  # Windows
-                        # Use rmdir with force flag
-                        result = subprocess.run(['rmdir', '/s', '/q', str(path)], 
-                                              capture_output=True, text=True, check=False)
-                        if result.returncode == 0:
-                            logger.info(f"Successfully removed directory using rmdir: {path}")
-                            return True
-                        else:
-                            # Try rd command as alternative
-                            result = subprocess.run(['rd', '/s', '/q', str(path)], 
-                                                  capture_output=True, text=True, check=False)
-                            if result.returncode == 0:
-                                logger.info(f"Successfully removed directory using rd: {path}")
-                                return True
-                    else:  # Unix-like
-                        result = subprocess.run(['rm', '-rf', str(path)], 
-                                              capture_output=True, text=True, check=False)
-                        if result.returncode == 0:
-                            logger.info(f"Successfully removed directory using rm: {path}")
-                            return True
-                except Exception as e:
-                    logger.warning(f"System command failed: {e}")
-                
-        except PermissionError as e:
-            logger.warning(f"Cleanup attempt {attempt + 1}/{max_retries} failed with PermissionError: {e}")
-        except OSError as e:
-            logger.warning(f"Cleanup attempt {attempt + 1}/{max_retries} failed with OSError: {e}")
-        except Exception as e:
-            logger.warning(f"Cleanup attempt {attempt + 1}/{max_retries} failed with unexpected error: {e}")
-        
-        # Wait before retrying, with exponential backoff
-        if attempt < max_retries - 1:
-            wait_time = retry_delay * (2 ** min(attempt, 3))  # Cap at 16 seconds max
-            logger.info(f"Retry se pehle {wait_time} seconds intezaar kiya jaa raha hai...")
-            time.sleep(wait_time)
-    
-    # If we get here, all attempts failed
-    logger.error(f"{max_retries} koshishon ke baad directory {path} delete nahi ho saki.")
-    logger.error("You may need to manually delete this directory later.")
-    return False
-
-# def cleanup_temp_directories(final_state: DocumentationState):
-    """
-    Clean up temporary directories with comprehensive error handling.
-    """
-    cleanup_success = True
-    
-    # Clean up source temp directory
-    temp_source_dir = final_state.temp_source_clone_dir
-    if temp_source_dir and temp_source_dir.exists():
-        logger.info("--- 🧹 Cleaning up temporary source directory ---")
-        if not robust_rmtree(temp_source_dir):
-            cleanup_success = False
-    
-    # Clean up docs temp directory
-    temp_docs_dir = final_state.temp_docs_clone_dir
-    if temp_docs_dir and temp_docs_dir.exists():
-        logger.info("--- 🧹 Cleaning up temporary docs directory ---")
-        if not robust_rmtree(temp_docs_dir):
-            cleanup_success = False
-    
-    # Clean up parent directory if it exists and is empty
-    if temp_source_dir and temp_source_dir.parent.exists():
-        try:
-            # Check if parent directory is empty
-            if not any(temp_source_dir.parent.iterdir()):
-                temp_source_dir.parent.rmdir()
-                logger.info(f"Removed empty parent directory: {temp_source_dir.parent}")
-        except Exception as e:
-            logger.warning(f"Could not remove parent directory: {e}")
-    
-    if cleanup_success:
-        logger.info("✅ All temporary directories cleaned up successfully.")
-    else:
-        logger.warning("⚠️  Some temporary directories could not be cleaned up automatically.")
-    
-    return cleanup_success
-
-def run_pipeline(app, initial_state: DocumentationState) -> DocumentationState:
-    """
-    Runs one iteration of the graph and handles comprehensive cleanup.
-    """
-    logger.info("--- 🚀 Invoking LangGraph Workflow ---")
-    
-    final_state_obj = None
-    try:
-        # LangGraph can return a dictionary, so we reconstruct our state object
-        final_state_dict = app.invoke(initial_state)
-        final_state_obj = DocumentationState(**final_state_dict)
-        
-        if final_state_obj.error_message:
-            logger.error(f"  [ERROR] Workflow failed: {final_state_obj.error_message}")
-        else:
-            logger.info("  [SUCCESS] Workflow iteration completed successfully.")
-            
-    except Exception as e:
-        logger.error(f"  [CRITICAL ERROR] Workflow crashed: {e}")
-        # If invoke fails, we use the initial state and set the error
-        final_state_obj = initial_state
-        final_state_obj.error_message = str(e)
-    
-    # # Always attempt cleanup, regardless of workflow success/failure
-    # if final_state_obj:
-    #     cleanup_temp_directories(final_state_obj)
-    
-    return final_state_obj
-
-def main():
-    """
-    Main function with comprehensive error handling and URL-based input.
-    """
-    try:
-        # Ensure polling_state.json exists
-        state_file = Path("./polling_state.json")
-        if not state_file.exists():
-            state_file.write_text('{"last_commit_hash": null}')
-
-        # User se repository URLs lein
-        source_repo_url, docs_repo_url = get_repo_urls()
-        
-        # --- YAHAN BADLAAV HAI ---
-        # Ab hum config se paths check karenge
-        should_initialize = not (FAISS_INDEX_PATH.exists() and MAPPING_PATH.exists())
-
-        if should_initialize:
-            print("-" * 50)
-            logger.info("Blueprint nahi mila. One-time setup shuru kiya jaa raha hai...")
-            
-            # Initialization ke liye temporary directories
-            temp_init_dir = Path(f"./temp_init_{os.getpid()}")
-            temp_source_path = temp_init_dir / "source"
-            temp_docs_path = temp_init_dir / "docs"
-            
-            try:
-                # Initialization ke liye repositories clone karein
-                logger.info("One-time setup ke liye repositories clone ki jaa rahi hain...")
-                if not git_operations.clone_repo(source_repo_url, temp_source_path):
-                    raise Exception("Initialization ke liye source repo clone nahi ho saki.")
-                if not git_operations.clone_repo(docs_repo_url, temp_docs_path):
-                    raise Exception("Initialization ke liye docs repo clone nahi ho saki.")
-
-                # Local paths ke saath function call karein
-                create_initial_index_and_mapping(str(temp_source_path), str(temp_docs_path))
-                
-                logger.info("Initialization poora hua.")
-                print("-" * 50)
-            
-            finally:
-                # Temporary directories ko clean up karein
-                logger.info("Initialization se temporary directories ko clean up kiya jaa raha hai...")
-                if temp_init_dir.exists():
-                    robust_rmtree(temp_init_dir)
-        else:
-            logger.info("Blueprint mil gaya. Agent seedhe shuru kiya jaa raha hai.")
-        # --- BADLAAV KHATM ---
-        
-        # Build graph only once
-        logger.info("--- 🔧 Building LangGraph workflow ---")
-        app = build_graph()
-        logger.info("--- ✅ Graph built successfully ---")
-
-        # --- Initial Run ---
-        logger.info("--- 🚀 Starting Initial Documentation Run ---")
-        initial_state = DocumentationState(
-            source_repo_url=source_repo_url,
-            docs_repo_url=docs_repo_url
+    # Use ClickException to exit the program gracefully
+    raise click.ClickException(
+        click.style(
+            "Program terminated due to configuration errors.", fg="red", bold=True
         )
-        
-        final_state = run_pipeline(app, initial_state)
-        logger.info("--- ✅ Initial Documentation Generation Complete ---")
-        
-        # --- Continuous Polling Loop (Currently Disabled) ---
-        # Uncomment below section to enable continuous polling mode
-        """
-        logger.info(f"--- 🔄 Starting Continuous Polling Mode (Interval: {POLLING_INTERVAL_SECONDS} seconds) ---")
-        
-        consecutive_errors = 0
-        max_consecutive_errors = 5
-        
-        while True:
-            try:
-                # Create incremental update state
-                incremental_state = DocumentationState(
-                    source_repo_url=source_repo_url,
-                    docs_repo_url=docs_repo_url,
-                    is_incremental_update=True,
-                    files_to_document={},
-                    documentation_snippets={},
-                    error_message=None,
-                    commit_hash=None,
-                    git_diff_content=None,
-                    parsed_code_changes=[],
-                    temp_source_clone_dir=None,
-                    temp_docs_clone_dir=None
+    )
+
+
+@cli.command()
+@click.option(
+    "--model",
+    "-m",
+    default="gemini-2.0-flash-exp",
+    show_default=True,
+    help="Specifies the model to use for completion.",
+    type=str,
+)
+@click.option(
+    "--temperature",
+    "-t",
+    default=0.2,
+    show_default=True,
+    help="Sets the generation temperature for the model. Lower values make the model more deterministic.",
+    type=float,
+)
+@click.option(
+    "--request-timeout",
+    "-r",
+    default=60,
+    show_default=True,
+    help="Defines the timeout in seconds for the API request.",
+    type=int,
+)
+@click.option(
+    "--base-url",
+    "-b",
+    default="https://api.openai.com/v1",
+    show_default=True,
+    help="The base URL for the API calls.",
+    type=str,
+)
+@click.option(
+    "--hierarchy-path",
+    "-hp",
+    default=".project_doc_record",
+    show_default=True,
+    help="The name or path for the project hierarchy file, used to organize documentation structure.",
+    type=str,
+)
+@click.option(
+    "--markdown-docs-path",
+    "-mdp",
+    default="markdown_docs",
+    show_default=True,
+    help="The folder path where Markdown documentation will be stored or generated.",
+    type=str,
+)
+@click.option(
+    "--ignore-list",
+    "-i",
+    default="",
+    help="A comma-separated list of files or directories to ignore during documentation generation.",
+)
+@click.option(
+    "--language",
+    "-l",
+    default="English",
+    show_default=True,
+    help="The ISO 639 code or language name for the documentation. ",
+    type=str,
+)
+@click.option(
+    "--max-thread-count",
+    "-mtc",
+    default=4,
+    show_default=True,
+)
+@click.option(
+    "--log-level",
+    "-ll",
+    default="INFO",
+    show_default=True,
+    help="Sets the logging level (e.g., DEBUG, INFO, WARNING, ERROR, CRITICAL) for the application. Default is INFO.",
+    type=click.Choice([level.value for level in LogLevel], case_sensitive=False),
+)
+@click.option(
+    "--github-pat",
+    envvar="GITHUB_PAT",
+    help="GitHub Personal Access Token for pushing documentation. Can also be set via GITHUB_PAT environment variable.",
+    type=str,
+)
+@click.option(
+    "--print-hierarchy",
+    "-pr",
+    is_flag=True,
+    show_default=True,
+    default=False,
+    help="If set, prints the hierarchy of the target repository when finished running the main task.",
+)
+@click.option(
+    "--repo-path",
+    "-rp",
+    default=".",
+    show_default=True,
+    help="The path to the repository to be documented.",
+    type=click.Path(exists=True, file_okay=False, dir_okay=True, readable=True, resolve_path=True),
+)
+def run(
+    model,
+    temperature,
+    request_timeout,
+    base_url,
+    hierarchy_path,
+    markdown_docs_path,
+    ignore_list,
+    language,
+    max_thread_count,
+    log_level,
+    github_pat,
+    print_hierarchy,
+    repo_path,
+):
+    """Run the program with the specified parameters."""
+    try:
+        # Fetch and validate the settings using the SettingsManager
+        setting = SettingsManager.get_setting()
+        if not setting or not setting.project or not setting.project.source_url or not setting.project.docs_url:
+            raise click.ClickException(
+                click.style(
+                    "Missing SOURCE_URL or DOCS_URL. Please set them in your .env file.",
+                    fg="red",
+                    bold=True,
                 )
-                
-                # Run incremental update pipeline
-                result_state = run_pipeline(app, incremental_state)
-                
-                # Reset error counter on successful run
-                if result_state and not result_state.error_message:
-                    consecutive_errors = 0
-                else:
-                    consecutive_errors += 1
-                    
-                # If too many consecutive errors, increase polling interval
-                if consecutive_errors >= max_consecutive_errors:
-                    extended_interval = POLLING_INTERVAL_SECONDS * 3
-                    logger.warning(f"Too many consecutive errors. Extending polling interval to {extended_interval} seconds.")
-                    time.sleep(extended_interval)
-                    consecutive_errors = 0  # Reset counter
-                else:
-                    logger.info(f"--- 😴 Sleeping for {POLLING_INTERVAL_SECONDS} seconds... Press Ctrl+C to stop. ---")
-                    time.sleep(POLLING_INTERVAL_SECONDS)
-                    
-            except KeyboardInterrupt:
-                logger.info("\n--- 🛑 User interrupted. Shutting down the agent. ---")
-                break
-            except Exception as e:
-                consecutive_errors += 1
-                logger.error(f"Unexpected error in polling loop: {e}")
-                if consecutive_errors >= max_consecutive_errors:
-                    logger.error("Too many consecutive errors. Shutting down.")
-                    break
-                time.sleep(POLLING_INTERVAL_SECONDS)
-        """
+            )
+        SettingsManager.initialize_with_params(
+            target_repo=Path(repo_path),
+            source_url=str(setting.project.source_url),
+            docs_url=str(setting.project.docs_url),
+            github_pat=github_pat,
+            hierarchy_name=hierarchy_path,
+            markdown_docs_name=markdown_docs_path,
+            ignore_list=[item.strip() for item in ignore_list.split(",") if item],
+            language=language,
+            log_level=log_level,
+            model=model,
+            temperature=temperature,
+            max_thread_count=max_thread_count,
+            key_path="ztr1-463311-d428636e7969.json",
+            project_id="ztr1-463311",
+            region="us-central1",
+            webhook_url="https://mygithubhook.loca.lt",
+            reference_docx_path=Path("templates/reference.docx"),
+            webhook_secret=os.getenv("WEBHOOK_SECRET"),
+        )
+        setup_logger(log_level=log_level)
+    except ValidationError as e:
+        handle_setting_error(e)
+        return
+
+    # If settings are successful, run the task
+    from runner import Runner
+    runner = Runner()
+    runner.run()
+    logger.success("Documentation task completed.")
+    if print_hierarchy:
+        runner.meta_info.target_repo_hierarchical_tree.print_recursive()
+        logger.success("Hierarchy printed.")
+
+
+@cli.command()
+def clean():
+    delete_fake_files()
+    logger.success("Fake files have been cleaned up.")
+
+
+@cli.command()
+def diff():
+    """Check for changes and print which documents will be updated or generated."""
+    try:
+        # Fetch and validate the settings using the SettingsManager
+        setting = SettingsManager.get_setting()
+    except ValidationError as e:
+        handle_setting_error(e)
+        return
+    from runner import Runner
+    runner = Runner()
+    if runner.meta_info.in_generation_process:  # If not in the generation process, start detecting changes
+        click.echo("This command only supports pre-check")
+        raise click.Abort()
+
+    file_path_reflections, jump_files = make_fake_files()
+    new_meta_info = MetaInfo.init_meta_info(file_path_reflections, jump_files)
+    new_meta_info.load_doc_from_older_meta(runner.meta_info)
+    delete_fake_files()
+
+    DocItem.check_has_task(
+        new_meta_info.target_repo_hierarchical_tree,
+        ignore_list=setting.project.ignore_list,
+    )
+    if new_meta_info.target_repo_hierarchical_tree.has_task:
+        click.echo("The following docs will be generated/updated:")
+        new_meta_info.target_repo_hierarchical_tree.print_recursive(
+            diff_status=True, ignore_list=setting.project.ignore_list
+        )
+    else:
+        click.echo("No docs will be generated/updated, check your source-code update,")
+
+
+@cli.command()
+def monitor():
+    """Monitors the repository for changes and updates documentation."""
+    # --- Your existing setup logic ---
+    project_manager = ProjectManager(repo_path=".")
+
+    setting = SettingsManager.get_setting()
+    # --------------------------------
+
+    # --- New Webhook and Monitoring Logic ---
+    try:
+        # Extract owner and repo from source_url
+        source_url = setting.project.source_url
+        if not source_url:
+            raise ValueError("source_url is not configured in settings.")
+            
+        parts = source_url.rstrip('.git').split('/')
+        owner, repo = parts[-2], parts[-1]
         
-    except KeyboardInterrupt:
-        logger.info("\n--- 🛑 User interrupted during setup. Shutting down. ---")
+        # Ensure the webhook is set up
+        webhook_manager = WebhookManager()
+        webhook_manager.ensure_webhook_exists(owner, repo)
+
+        # Start the monitoring service in a background thread
+        logger.info("Starting the monitoring service...")
+        monitor_service = MonitoringService()
+        
+        # Running the service in a separate thread so the main app can continue
+        monitor_thread = threading.Thread(target=monitor_service.start, daemon=True)
+        monitor_thread.start()
+        
+        logger.success("✅ Monitoring service is running in the background.")
+
     except Exception as e:
-        logger.error(f"Critical error in main function: {e}")
-        sys.exit(1)
-    finally:
-        logger.info("--- 👋 Agent shutdown complete. Goodbye! ---")
+        logger.error(f"❌ Failed to set up webhook or start monitoring: {e}")
+        # Decide if you want to exit or continue without monitoring
+        return
+
+    # The rest of your application can run here.
+    # For this example, we'll just wait for user input to keep it alive.
+    try:
+        while True:
+            print("\nApplication is running. Press Ctrl+C to exit.")
+            time.sleep(3600)
+    except KeyboardInterrupt:
+        logger.info("Shutting down the application.")
+
 
 if __name__ == "__main__":
-    main()
+    cli()
